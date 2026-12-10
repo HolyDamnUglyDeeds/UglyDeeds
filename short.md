@@ -5,8 +5,8 @@
 有警員當面告訴我，他的職務就是**施加恩惠給民眾**。  
 A police officer told me to my face that his job was to **grant favors to the public**.
 
-<span class="g0">我懇請你們去調勤務密錄器的影片，看完上下文，我懇請你們告訴我，我的理解有誤。</span>  
-<span class="g17">I implore you to review the officers’ body-camera footage. Watch the full context, then tell me I’m wrong.</span>
+<span class="g">我懇請你們去調勤務密錄器的影片，看完上下文，我懇請你們告訴我，我的理解有誤。</span>  
+<span class="g">I implore you to review the officers’ body-camera footage. Watch the full context, then tell me I’m wrong.</span>
 
 同時。  
 Meanwhile, 
@@ -99,7 +99,7 @@ The cold fact:
 > <strong class="rd">酒駕，酒測，登記之類的例行程序之後，警察跟我說的第一件事是：
 > After the breathalyzer, the paperwork, and the routine, the officer's first words were:  </strong>    
 >
-> <span class="g24">『對方替代役是開救護車的』<br>
+> <span class="g">『對方替代役是開救護車的』<br>
 > "The other driver was a former alternative service ambulance driver."</span>  
 
 <br>  
@@ -121,7 +121,7 @@ The cold fact:
 > <strong class="rd">承辦員警問我：然後，<br>
 >  the officer asked: 'Then...  <br>  
 >
-> <span class="g22">『我就飛出去了』<br>
+> <span class="g">『我就飛出去了』<br>
 > "I flew out,"</span>  
 > 對不對?    
 > right?  
@@ -174,9 +174,9 @@ It is all the same.
 只要他們想  
 As long as they desire it,   
 
-<span class="g10">想下海?</span>    
+<span class="g">想下海?</span>    
 
-<span class="g24">"Want her in the trade?"</span>  
+<span class="g">"Want her in the trade?"</span>  
 
 <strong>Everything is permitted.</strong>
 <br>  
@@ -190,49 +190,49 @@ The cold fact.
 > 從疫情時開始  
 > Since the COVID-19 pandemic,  
 > 
-> <span class="g20">持續到現在。</span>    
-> <span class="g18">persistent, uninterrupted, ongoing surveillance and dissemination is sustained, even now.</span>   
+> <span class="g">持續到現在。</span>    
+> <span class="g">persistent, uninterrupted, ongoing surveillance and dissemination is sustained, even now.</span>   
 > <br>  
 > 
-> <span class="g12">我在電子設備裡輸入的「每一個字」，</span>  
-> <span class="g16">Every single words I type, </span>  
+> <span class="g">我在電子設備裡輸入的「每一個字」，</span>  
+> <span class="g">Every single words I type, </span>  
 > <br>  
 > 
-> <span class="g23">我的私人筆記，</span>  
-> <span class="g13">each of my personal notes,</span>  
+> <span class="g">我的私人筆記，</span>  
+> <span class="g">each of my personal notes,</span>  
 > <br>  
 > 
-> <span class="g1">我的私人寫作，</span>  
-> <span class="g24">all my persional writings,</span>  
+> <span class="g">我的私人寫作，</span>  
+> <span class="g">all my persional writings,</span>  
 > <br>  
 > 
-> <span class="g21">我的私人通訊，</span>  
-> <span class="g16">all my private conversations and communications, </span>  
+> <span class="g">我的私人通訊，</span>  
+> <span class="g">all my private conversations and communications, </span>  
 > <br>  
 > 
-> <span class="g25">而且是雙向散佈，</span>  
-> <span class="g24">Is disseminated bidirectionally,</span>  
+> <span class="g">而且是雙向散佈，</span>  
+> <span class="g">Is disseminated bidirectionally,</span>  
 > <br>  
 > 
-> <span class="g6">我的私人數位內容，</span>  
-> <span class="g11">All my private digital info and ontent,</span>  
+> <span class="g">我的私人數位內容，</span>  
+> <span class="g">All my private digital info and ontent,</span>  
 > <br>  
 > 
-> <span class="g7">我的物理位置，</span>  
-> <span class="g21">my each and every location,  </span>  
+> <span class="g">我的物理位置，</span>  
+> <span class="g">my each and every location,  </span>  
 > <br>  
 > 
-> <span class="g7">我的舉止與言論</span>  
-> <span class="g4">all my actions and words, </span>  
+> <span class="g">我的舉止與言論</span>  
+> <span class="g">all my actions and words, </span>  
 > <br>  
 > 
-> <span class="g13">全部都會被散佈</span>  
-> <span class="g21">s dissemiated. </span>  
+> <span class="g">全部都會被散佈</span>  
+> <span class="g">s dissemiated. </span>  
 > <br>  
 > <br> 
 >
-> <span class="g20">甚至是跨國散佈</span>  
-> <span class="g10">even transnationally.</span>  
+> <span class="g">甚至是跨國散佈</span>  
+> <span class="g">even transnationally.</span>  
 
 <br>
 
@@ -262,20 +262,20 @@ But I know,
 <br>
 <br>    
 
-<span class="g11">從疫情到現在</span>   
-<span class="g25">Since the COVID-19 pandemic, </span>    
+<span class="g">從疫情到現在</span>   
+<span class="g">Since the COVID-19 pandemic, </span>    
 <br>  
 
-<span class="g8">監控與散佈這件事</span>   
-<span class="g15">the surveillance and disseminations, </span>    
+<span class="g">監控與散佈這件事</span>   
+<span class="g">the surveillance and disseminations, </span>    
 <br>  
 
-<span class="g5">從來不曾被阻止</span>    
-<span class="g23">never stopped,</span>     
+<span class="g">從來不曾被阻止</span>    
+<span class="g">never stopped,</span>     
 <br>  
 
-<span class="g18">從來不曾被改變</span>    
-<span class="g18">never changed.</span>      
+<span class="g">從來不曾被改變</span>    
+<span class="g">never changed.</span>      
 <br>  
 <br>  
 
@@ -283,32 +283,32 @@ But I know,
 > <strong class="rd">沒人比你們更清楚，無論有多艱難  
 > Of all people, you know this best. No matter how hard it is,
 > 
-> <span class="g18">我是什麼身份</span>  
-> <span class="g5">who I am and what I am,</span>  
+> <span class="g">我是什麼身份</span>  
+> <span class="g">who I am and what I am,</span>  
 > <br>   
 > 
-> <span class="g10">我作過什麼</span>  
-> <span class="g17">what I have done, </span>  
+> <span class="g">我作過什麼</span>  
+> <span class="g">what I have done, </span>  
 > <br>   
 > 
-> <span class="g12">我沒作過什麼</span>  
-> <span class="g0">what I have never done, </span>  
+> <span class="g">我沒作過什麼</span>  
+> <span class="g">what I have never done, </span>  
 > <br>   
 > 
-> <span class="g20">我堅守著什麼</span>  
-> <span class="g21">and what I hold like oaths.</span>  
+> <span class="g">我堅守著什麼</span>  
+> <span class="g">and what I hold like oaths.</span>  
 > <br>   
 > 
-> <span class="g21">你們一個個、一群群又是什麼身份</span>  
-> <span class="g21">Each and every one of you, what authority or office do you even claim?</span>  
+> <span class="g">你們一個個、一群群又是什麼身份</span>  
+> <span class="g">Each and every one of you, what authority or office do you even claim?</span>  
 > <br>   
 > 
-> <span class="g3">你們一個個，一群群，</span>  
-> <span class="g6">Each and every one of you,  </span>  
+> <span class="g">你們一個個，一群群，</span>  
+> <span class="g">Each and every one of you,  </span>  
 > <br>   
 > 
-> <span class="g5">又都堅持著，到處幹著些什麼</span>  
-<span class="g24">While posturing in your official capacities, what filth and illegal atrocities do you persistently spread everywhere?</span>  
+> <span class="g">又都堅持著，到處幹著些什麼</span>  
+<span class="g">While posturing in your official capacities, what filth and illegal atrocities do you persistently spread everywhere?</span>  
 <br>   
 </strong><br>  
 
@@ -334,11 +334,11 @@ aside from the surveillance, aside from the literal
 there were also real time threats at my home,  
 <br>
 
-<span class="g7">一波又一波的</span>  
-<span class="g25">wave upon wave of</span>   
+<span class="g">一波又一波的</span>  
+<span class="g">wave upon wave of</span>   
 <br>  
-<span class="g16">黑色恐嚇</span>  
-<span class="g7">black terror.</span>  
+<span class="g">黑色恐嚇</span>  
+<span class="g">black terror.</span>  
 <br>  
 
 請問，   
@@ -350,15 +350,15 @@ when you are an ordinary citizen with an impeccably clean record and a completel
 
 <br>  
 
-<span class="g22">正因為，就因為</span>  
-<span class="g25">precisely because, simply because </span>  
+<span class="g">正因為，就因為</span>  
+<span class="g">precisely because, simply because </span>  
 <br>  
-<span class="g17">你是身家清白，背景乾淨單純的</span>  
-<span class="g7">you are an ordinary citizen </span>  
+<span class="g">你是身家清白，背景乾淨單純的</span>  
+<span class="g">you are an ordinary citizen </span>  
 <br>  
  
-<span class="g23">普通民眾</span>  
-<span class="g23">with an impeccably clean record and a completely untainted background, </span>  
+<span class="g">普通民眾</span>  
+<span class="g">with an impeccably clean record and a completely untainted background, </span>  
 <br>  
 
 
@@ -370,12 +370,12 @@ facing the yielding hostility, chilling and intimidation from both the underworl
 compounded by  
 
 
-<span class="g23">絲毫不掩飾</span>  
-<span class="g14">unmasked</span>    
+<span class="g">絲毫不掩飾</span>  
+<span class="g">unmasked</span>    
 <br>  
 
-<span class="g14">明擺著的黑白勾結</span>  
-<span class="g16">collusion between officials and criminals,</span>  
+<span class="g">明擺著的黑白勾結</span>  
+<span class="g">collusion between officials and criminals,</span>  
 <br>  
 
 你該怎麼辦?  
@@ -392,27 +392,27 @@ Do not forget.
 There were   
 
 <strong class="rd">在網路上到處緊跟著你的     
-<span class="g6">活摘器官的廣告</span>     
-<span class="g8">organ harvesting advertisements</span> tracking you online.</strong>   
+<span class="g">活摘器官的廣告</span>     
+<span class="g">organ harvesting advertisements</span> tracking you online.</strong>   
 <br>  
 <br>
 
-<span class="g22">對 !</span>    
-<span class="g18">Correct. </span>    
+<span class="g">對 !</span>    
+<span class="g">Correct. </span>    
 <br>  
-<span class="g14">是廣告。</span>    
-<span class="g18">Advertisements.</span>      
+<span class="g">是廣告。</span>    
+<span class="g">Advertisements.</span>      
 <br>  
 <br>  
 
-<span class="g13">是他們的投放</span>   
-<span class="g23">Their deployment.</span>   
+<span class="g">是他們的投放</span>   
+<span class="g">Their deployment.</span>   
 <br>  
-<span class="g6">是他們在張羅</span>  
-<span class="g20">Their arrangement.</span>   
+<span class="g">是他們在張羅</span>  
+<span class="g">Their arrangement.</span>   
 <br>  
-<span class="g12">是他們在組織</span>  
-<span class="g23">Their organization.</span>   
+<span class="g">是他們在組織</span>  
+<span class="g">Their organization.</span>   
 <br>  
 
 
@@ -466,61 +466,61 @@ Be fed, but in a state of exhaustion and sleep deprivation.
 Prolonged hunger.
 <br>  
 
-<span class="g11">在你臨吐之前，</span>   
-<span class="g0">Right before your emesis,</span>  
+<span class="g">在你臨吐之前，</span>   
+<span class="g">Right before your emesis,</span>  
 <br>  
 
-<span class="g10">有人跟你說了什麼，</span>  
-<span class="g16">someone spoke something to you.</span>  
+<span class="g">有人跟你說了什麼，</span>  
+<span class="g">someone spoke something to you.</span>  
 <br>  
 
-<span class="g24">你吐完，</span>  
-<span class="g22">你清理完穢物後，</span>  
-<span class="g21">After cleaning the filth, </span>  
+<span class="g">你吐完，</span>  
+<span class="g">你清理完穢物後，</span>  
+<span class="g">After cleaning the filth, </span>  
 <br>  
 
-<span class="g22">你忘了這事。</span>  
-<span class="g22">You forgot had someone spoke to you before.</span>  
+<span class="g">你忘了這事。</span>  
+<span class="g">You forgot had someone spoke to you before.</span>  
 <br>  
 
-<span class="g23">這很罕見?</span>  
-<span class="g2">Is this rare?</span>  
+<span class="g">這很罕見?</span>  
+<span class="g">Is this rare?</span>  
 <br>  
 
-<span class="g7">這在醫學上不常見?</span>  
-<span class="g22">Medically uncommon?</span>  
+<span class="g">這在醫學上不常見?</span>  
+<span class="g">Medically uncommon?</span>  
 <br>  
 
-<span class="g12">這在現實中不常見?</span>  
-<span class="g1">Unrealistic?</span>  
+<span class="g">這在現實中不常見?</span>  
+<span class="g">Unrealistic?</span>  
 <br>  
 
-<span class="g19">然後，</span>  
-<span class="g22">Then, </span>  
+<span class="g">然後，</span>  
+<span class="g">Then, </span>  
 <br>  
 
-<span class="g16">你們一個又一個，</span>  
-<span class="g22">each of you,</span>  
+<span class="g">你們一個又一個，</span>  
+<span class="g">each of you,</span>  
 <br>  
 
-<span class="g9">在趁人之危之後，</span>  
-<span class="g11">taking advantage of the situation, </span>  
+<span class="g">在趁人之危之後，</span>  
+<span class="g">taking advantage of the situation, </span>  
 <br>  
 
-<span class="g12">還繼續作了什麼?</span>  
-<span class="g14">what did you do?</span>  
+<span class="g">還繼續作了什麼?</span>  
+<span class="g">what did you do?</span>  
 <br>  
 
-<span class="g14">到處作了什麼?</span>  
-<span class="g14">What did you do around me?</span>  
+<span class="g">到處作了什麼?</span>  
+<span class="g">What did you do around me?</span>  
 <br>  
 
-<span class="g4">到處跟著我去散佈謠言，</span>  
-<span class="g17">Following me everywhere to spread rumors. </span>  
+<span class="g">到處跟著我去散佈謠言，</span>  
+<span class="g">Following me everywhere to spread rumors. </span>  
 <br>  
 
-<span class="g24">很有本事??</span>  
-<span class="g4">You consider that an achievement?</span>  
+<span class="g">很有本事??</span>  
+<span class="g">You consider that an achievement?</span>  
 <br>  
 
 
@@ -530,12 +530,12 @@ Do not forget.
 因為那大女兒的狀況，我決定寬容，
 I was lenient due to the eldest daughter's situation.  
 
-<span class="g19">我寬容的是那大女兒</span>  
-<span class="g22">I was lenient to the daughter,</span>  
+<span class="g">我寬容的是那大女兒</span>  
+<span class="g">I was lenient to the daughter,</span>  
 <br>  
 
-<span class="g13">不是你們這些指使大女兒的髒東西</span>  
-<span class="g7">not the filth ordering her.</span>  
+<span class="g">不是你們這些指使大女兒的髒東西</span>  
+<span class="g">not the filth ordering her.</span>  
 <br>  
 
 
@@ -599,9 +599,9 @@ Objective Facts:
 > They ignored me of course.  
 > <br>  
 >
-> <span class="g9">沒發生過的事</span>  
-> <span class="g21">他們就是不可能有證據</span>  
-> <span class="g11">It's simply impossible for them to produce evidence for a theft that ever occurred.</span>  
+> <span class="g">沒發生過的事</span>  
+> <span class="g">他們就是不可能有證據</span>  
+> <span class="g">It's simply impossible for them to produce evidence for a theft that ever occurred.</span>  
 <br>  
 <br>  
 
@@ -614,14 +614,14 @@ Afterward, the attitude of staff always shifted wherever I appeared more than on
 In Taichung,   
 <br>  
 
-<span class="g1">從超商店員口中得知，</span>  
-<span class="g6">I learned from the convenience store clerks,</span>  
+<span class="g">從超商店員口中得知，</span>  
+<span class="g">I learned from the convenience store clerks,</span>  
 <br>  
 
-<span class="g8">他們甚至還提早，</span>  
-<span class="g4">趕在我抵達超商之前</span>  
-<span class="g25">先去造謠。</span>  
-<span class="g24">they disseminated defamatory information about me before I had even arrived.</span>  
+<span class="g">他們甚至還提早，</span>  
+<span class="g">趕在我抵達超商之前</span>  
+<span class="g">先去造謠。</span>  
+<span class="g">they disseminated defamatory information about me before I had even arrived.</span>  
 <br>  
 <br>  
 
@@ -631,7 +631,7 @@ Objective Facts:
 > <strong class="rd">直到我出院後，回到板橋，看見超商店員拿起掛在脖子上的3c產品，在我看得見的地方，</strong>  
 > <br>  
 >
-> <span class="g12">照著念</span>    
+> <span class="g">照著念</span>    
 > <br>  
 
 > <strong class="rd">In Banqiao, after hospitalization, I observed an convenience store employee reading from a device in the plain view: </strong>   
@@ -649,16 +649,16 @@ Objective Facts:
 
 <strong class="rd">
 
-<span class="g12">這些人全台全場緊迫盯人</span>  
-<span class="g21">They tailed and surveilled me everywhere I go, </span>  
+<span class="g">這些人全台全場緊迫盯人</span>  
+<span class="g">They tailed and surveilled me everywhere I go, </span>  
 <br>  
 
-<span class="g25">他們很清楚我從沒偷過東西</span>  
-<span class="g17">They know I have never stolen. </span>  
+<span class="g">他們很清楚我從沒偷過東西</span>  
+<span class="g">They know I have never stolen. </span>  
 <br>  
 
-<span class="g10">但這些人就是這樣公然造謠。</span>  
-<span class="g10">They disseminated their lies anyway.</span>  
+<span class="g">但這些人就是這樣公然造謠。</span>  
+<span class="g">They disseminated their lies anyway.</span>  
 <br>  
 <br>  
 
@@ -667,15 +667,15 @@ Objective Facts:
 In Shimen, the clerk even walk beside my seat and whisper with the voice I can here very clearly:   
 <br>  
 
-<span class="g8">你怎麼還沒被警察抓走？</span>  
-<span class="g16">why haven't you been arrested yet? </span>  
+<span class="g">你怎麼還沒被警察抓走？</span>  
+<span class="g">why haven't you been arrested yet? </span>  
 <br>  
 <br>  
 
 原因一樣很單純</strong>
 
-<span class="g22">老梅那間超商的店員跑來串門子時造的謠。</span>    
-<span class="g11">This occurred after a visit from the clerk of the Laomei store.</span>  
+<span class="g">老梅那間超商的店員跑來串門子時造的謠。</span>    
+<span class="g">This occurred after a visit from the clerk of the Laomei store.</span>  
 <br>  
 
 這種賤事至今不曾改善。  
@@ -700,8 +700,8 @@ Objective Fact:
 
 <br>   
 
-<span class="g13">因為他被告知我是超商慣竊</span>  
-<span class="g20">Because he has been told I am a habitual convenience store thief.</span>  
+<span class="g">因為他被告知我是超商慣竊</span>  
+<span class="g">Because he has been told I am a habitual convenience store thief.</span>  
 <br>  
 
 <br>  
@@ -827,40 +827,40 @@ ignore a patient's warning,
 and forcibly insist they lie flat.  
 
 
-<span class="g24">事實證明，</span>  
-<span class="g15">The outcome was immediate: </span>  
+<span class="g">事實證明，</span>  
+<span class="g">The outcome was immediate: </span>  
 <br>  
 
-<span class="g24">我躺下不到五分鐘，</span>  
-<span class="g7">就停止呼吸心跳了。</span>  
-<span class="g16">cardiopulmonary arrest within five minutes. </span>  
+<span class="g">我躺下不到五分鐘，</span>  
+<span class="g">就停止呼吸心跳了。</span>  
+<span class="g">cardiopulmonary arrest within five minutes. </span>  
 <br>  
 
-<span class="g15">但沒人為此負責。</span>  
-<span class="g23">No one was held accountable.</span>  
+<span class="g">但沒人為此負責。</span>  
+<span class="g">No one was held accountable.</span>  
 <br>  
 
-<span class="g21">在ICU的凌虐，</span>  
-<span class="g7">身上傷痕累累，</span>  
-<span class="g7">也沒人為此負責。</span>  
-<span class="g21">Neither the abuse nor visible physical scarring in the ICU,</span>  
+<span class="g">在ICU的凌虐，</span>  
+<span class="g">身上傷痕累累，</span>  
+<span class="g">也沒人為此負責。</span>  
+<span class="g">Neither the abuse nor visible physical scarring in the ICU,</span>  
 <br>  
 
-<span class="g18">在浮洲橋的構陷，</span>  
-<span class="g15">nor the entrapment at Fuzhou Bridge,</span>  
+<span class="g">在浮洲橋的構陷，</span>  
+<span class="g">nor the entrapment at Fuzhou Bridge,</span>  
 <br>  
 
-<span class="g19">也沒人為此負責。</span>  
-<span class="g18">no one had ever incurred any responsibility.</span>  
+<span class="g">也沒人為此負責。</span>  
+<span class="g">no one had ever incurred any responsibility.</span>  
 <br>  
 
 
-<span class="g19">新陳代謝科醫師不經照會在自行醫治心臟，</span>  
-<span class="g9">A metabolism specialist treating a heart without multidisciplinary consultation</span>  
+<span class="g">新陳代謝科醫師不經照會在自行醫治心臟，</span>  
+<span class="g">A metabolism specialist treating a heart without multidisciplinary consultation</span>  
 <br>  
 
-<span class="g20">也不必負責。</span>  
-<span class="g12">is similarly exempt from accountability.</span>  
+<span class="g">也不必負責。</span>  
+<span class="g">is similarly exempt from accountability.</span>  
 <br>  
 
 
@@ -906,27 +906,27 @@ Indeed,
 從來沒人為任何一件事負過任何責任。  
 No one is ever responsible for anything.
 
-<span class="g0">當員警在幹著違背職務與違法的事，</span>  
-<span class="g18">Police violate law and duty. </span>  
+<span class="g">當員警在幹著違背職務與違法的事，</span>  
+<span class="g">Police violate law and duty. </span>  
 <br>  
 
-<span class="g2">當醫生在幹著違背倫理與法律的事，</span>  
-<span class="g17">Doctors violate ethics and law. </span>  
+<span class="g">當醫生在幹著違背倫理與法律的事，</span>  
+<span class="g">Doctors violate ethics and law. </span>  
 <br>  
 
-<span class="g25">當這整件事曾參與的人，</span>  
-<span class="g7">人人濫權卻人人無責，</span>  
-<span class="g13">因為沒人有後果，</span>  
-<span class="g8">Power is being abused by everyone involved in my incidents
+<span class="g">當這整件事曾參與的人，</span>  
+<span class="g">人人濫權卻人人無責，</span>  
+<span class="g">因為沒人有後果，</span>  
+<span class="g">Power is being abused by everyone involved in my incidents
 But consequences are indeed absent.</span>  
 <br>  
 
-<span class="g16">北榮絕對不會是最後一次。</span>  
-<span class="g2">Taipei Veterans General Hospital is not an isolated incident.</span>  
+<span class="g">北榮絕對不會是最後一次。</span>  
+<span class="g">Taipei Veterans General Hospital is not an isolated incident.</span>  
 <br>  
 
-<span class="g9">醫師歡樂地腦力激蕩著將病患送進 ICU 的理由，也不會是最後一次</span>  
-<span class="g20">Physicians are cheerfully brainstorming justifications for ICU admissions. This will not be the last time either.</span>  
+<span class="g">醫師歡樂地腦力激蕩著將病患送進 ICU 的理由，也不會是最後一次</span>  
+<span class="g">Physicians are cheerfully brainstorming justifications for ICU admissions. This will not be the last time either.</span>  
 <br>  
 
 
@@ -951,7 +951,7 @@ But consequences are indeed absent.</span>
 畢竟，我只是在網路發表文字，  
 而各位是直接率團深入最慘烈的前線，  
 還作出驚人的貢獻，   
-還有成員被感染。
+還有成員被感染。  
 
 是主動的首選這件事沒有改變。  
 我猜這是我毫無貶意的最佳證明。</font>   
@@ -987,7 +987,7 @@ But consequences are indeed absent.</span>
 都是從一開始就完全不相信的。</strong>   
 <br>   
 
-<span class="g17">說完不到半小時，</span>    
+<span class="g">說完不到半小時，</span>    
 <br>  
 
 一個人渣走狗，用高速正面朝我疾走而來，  
@@ -1014,16 +1014,16 @@ But consequences are indeed absent.</span>
 而且人渣走狗這種示威你很熟，</strong>    
 <br>  
 
-<span class="g21">次數多到你忘不了，</span>   
+<span class="g">次數多到你忘不了，</span>   
 <br>  
 
-<span class="g8">次數多到你沒法誤會，</span>  
+<span class="g">次數多到你沒法誤會，</span>  
 <br>  
 
-<span class="g7">頻率高到你忘不了，</span>  
+<span class="g">頻率高到你忘不了，</span>  
 <br>  
 
-<span class="g21">頻率高到你誤會不了：</span>  
+<span class="g">頻率高到你誤會不了：</span>  
 <br>    
 
 因為人渣走狗總是太積極且太低能地證明著自己的低能。  
@@ -1035,13 +1035,13 @@ But consequences are indeed absent.</span>
 為何人渣走狗知道你 line 裡輸入的文字？</strong>    
 <br>  
 
-<span class="g7">到底是誰</span>  
+<span class="g">到底是誰</span>  
 <br>  
 
-<span class="g7">持續</span>  
+<span class="g">持續</span>  
 <br>  
 
-<span class="g5">將你的隱私散佈給人渣走狗？</span>  
+<span class="g">將你的隱私散佈給人渣走狗？</span>  
 <br>  
  
 <br>  
@@ -1072,7 +1072,7 @@ Objective Fact One:
 > 全都無法阻止他們竊取我輸入的文字  
 > <br> 
 > 
-> <span class="g6">連搬家都阻止不了他們的竊取我的隱私與文字</span>  
+> <span class="g">連搬家都阻止不了他們的竊取我的隱私與文字</span>  
 <br>    
 
 <strong class="rd">這會是警方的能力嗎？  
@@ -1080,10 +1080,10 @@ Objective Fact One:
 這麼作的理由是什麼？</strong>  
 <br>  
 
-<span class="g10">我當時所作的</span>  
+<span class="g">我當時所作的</span>  
 <br>  
 
-<span class="g15">不過就是在網路針對時事新聞發表意見而己</span>  
+<span class="g">不過就是在網路針對時事新聞發表意見而己</span>  
 <br>  
 <br>  
 
@@ -1093,19 +1093,19 @@ Objective Fact Two:
 > 一樣是我還沒開始流浪時。  
 > 他們曾經很明確的告訴我：  
 > 
-> <span class="g20">我的文字只會在少數幾個人之間流傳</span>  
+> <span class="g">我的文字只會在少數幾個人之間流傳</span>  
 > 
 > 當然，事實證明，府院與三黨高層都能知道我的文字內容。  
 
 大家還記得那傲慢且低能至極的  
 
-<span class="g17">7人投票評價人民意見</span>  
+<span class="g">7人投票評價人民意見</span>  
 <br>  
 
 與  
 <br>  
 
-<span class="g2">低能復囂張到極點的票數挽回訓斥</span>  
+<span class="g">低能復囂張到極點的票數挽回訓斥</span>  
 <br>  
 
 嗎 ?  
@@ -1129,21 +1129,21 @@ Objective Fact Four:
 > 當時他們非常熱衷於用投放文章放話？  
 > 同時還非常熱衷於用投放, 撞擊樓地板 / 牆壁  
 > 
-> <span class="g8">示威他們在我家這棟建築物裡有監控點</span>  
+> <span class="g">示威他們在我家這棟建築物裡有監控點</span>  
 > <br>  
 > 
 > 以及，  
 > 
-> <span class="g1">他們知道我在家作什麼</span>  
+> <span class="g">他們知道我在家作什麼</span>  
 > <br>  
 > 
-> <span class="g15">人渣知道深夜時我家裡的光源只有一盞桌燈與電腦螢幕</span>  
+> <span class="g">人渣知道深夜時我家裡的光源只有一盞桌燈與電腦螢幕</span>  
 > <br>  
 >  
-> <span class="g23">他們知道我電腦 /手機螢幕的畫面是什麼</span>  
+> <span class="g">他們知道我電腦 /手機螢幕的畫面是什麼</span>  
 > <br>  
 > 
-> <span class="g12">電視畫面 / 內容是什麼</span>  
+> <span class="g">電視畫面 / 內容是什麼</span>  
 > <br>  
 > 
 > 大家還記得嗎 ?   
@@ -1154,12 +1154,12 @@ Objective Fact Four:
 <br>
 > 
 就算《客觀事實二》對我宣稱<strong class="rd">我被竊取的文字只有少數人能看見，  
-其實是假傳聖旨的
+其實是假傳聖旨</strong>的
 
-<span class="g16">人渣</span>  
+<span class="g">人渣</span>  
 <br>  
 
-<span class="g0">在台灣，持續用 youtube 投放是警方辦得到的事？</span>  
+<span class="g">在台灣，持續用 youtube 投放是警方辦得到的事？</span>  
 <br>  
 
 同時，   
@@ -1199,10 +1199,10 @@ Objective Fact Four:
 沒什麼值得被理解。  
 沒什麼值得被同情。  
 
-<span class="g0">你就跟脅迫你的人擁有<strong>同樣的惡性。</strong>  
+<span class="g">你就跟脅迫你的人擁有<strong>同樣的惡性。</strong>  
 <br>  
 
-<span class="g21">你就跟他們一樣可惡</span>  
+<span class="g">你就跟他們一樣可惡</span>  
 <br>  
 <br>  
 
@@ -1252,32 +1252,32 @@ Consider their most stunningly <strong class="xb">incapable</strong> behaviors.
 【 客觀事實 】：
 Objective Fact:  
 
-> <span class="g25">他們很清楚所謂慣竊是他們栽贓的</span>  
-> <span class="g18">They planted the "habitual theft".</span>  
+> <span class="g">他們很清楚所謂慣竊是他們栽贓的</span>  
+> <span class="g">They planted the "habitual theft".</span>  
 > <br>  
-> <span class="g8">但他們血口噴人噴到連自己都信了</span>  
-> <span class="g24">They lie to the point of self-delusion.</span>  
-> <br>  
-> 
-> <span class="g21">They start to believe it is true. </span>  
+> <span class="g">但他們血口噴人噴到連自己都信了</span>  
+> <span class="g">They lie to the point of self-delusion.</span>  
 > <br>  
 > 
-> <span class="g1">他們持續對著你設下一個又一個的偷竊便利局，</span>  
-> <span class="g3">They continue to set traps for real habitual thieves to try to catch you steal while acting disgusted by habitual thieves.</span>  
+> <span class="g">They start to believe it is true. </span>  
+> <br>  
+> 
+> <span class="g">他們持續對著你設下一個又一個的偷竊便利局，</span>  
+> <span class="g">They continue to set traps for real habitual thieves to try to catch you steal while acting disgusted by habitual thieves.</span>  
 > <br>  
 >
-> <span class="g14">還會對你擺出對慣竊衊視的姿態，</span>  
-> <span class="g9">They even display the disdain reserved for habitual thieves.</span>  
+> <span class="g">還會對你擺出對慣竊衊視的姿態，</span>  
+> <span class="g">They even display the disdain reserved for habitual thieves.</span>  
 
 <br>  
 <br>  
 
-<span class="g23">一個人也就算了，</span>  
-<span class="g13">Individual delusion is one thing.</span>  
+<span class="g">一個人也就算了，</span>  
+<span class="g">Individual delusion is one thing.</span>  
 <br>  
-<span class="g13">當一群人集體自欺欺人至此，</span>  
-<span class="g25">當這群人都有共性與關聯，</span>  
-<span class="g16">當這些人持續在活躍，</span>  
+<span class="g">當一群人集體自欺欺人至此，</span>  
+<span class="g">當這群人都有共性與關聯，</span>  
+<span class="g">當這些人持續在活躍，</span>  
 <br>  
 
 當這些人持續在幹著出格的事，而且都很得意, 你只會收到一個強烈到無法抹去，無法無視的印象：  
@@ -1285,16 +1285,16 @@ Collective self deception among a connected,
 active group performing acts divorced from reality with confidence will sear a permanent impression into normal peoples' brand:    
 <br>
 
-<span class="g14">群體的扭曲。</span>  
-<span class="g22">Collective distortion.</span>  
+<span class="g">群體的扭曲。</span>  
+<span class="g">Collective distortion.</span>  
 <br>  
 
-<span class="g7">扭曲的群體</span>  
-<span class="g0">A warped group,</span>  
+<span class="g">扭曲的群體</span>  
+<span class="g">A warped group,</span>  
 <br>  
 
-<span class="g12">以執法人員為骨幹</span>  
-<span class="g6">centered on law enforcement.</span>  
+<span class="g">以執法人員為骨幹</span>  
+<span class="g">centered on law enforcement.</span>  
 <br>  
 
 <br>
@@ -1329,33 +1329,33 @@ Objective Fact:
 <strong class="rd">During the second report, the third attack, two significant concerns arose:</strong>  
 <br>  
 
-<span class="g7">一、動手打人的，</span>  
-<span class="g2">First, the attacker</span>  
+<span class="g">一、動手打人的，</span>  
+<span class="g">First, the attacker</span>  
 <br>  
 
-<span class="g22">居然可以站在警察後方兩步之處，</span>  
-<span class="g9">was permitted to stand 2 steps behind the officers</span>  
+<span class="g">居然可以站在警察後方兩步之處，</span>  
+<span class="g">was permitted to stand 2 steps behind the officers</span>  
 <br>  
 
-<span class="g1">全程監聽警察和被害人的對談。</span> 
-<span class="g21">and listen in on the entire conversation between myself and the police. </span>  
+<span class="g">全程監聽警察和被害人的對談。</span> 
+<span class="g">and listen in on the entire conversation between myself and the police. </span>  
 <br>  
 
-<span class="g18">甚至還參與對談。</span>  
-<span class="g25">He was even allowed to join the conversation.</span>  
+<span class="g">甚至還參與對談。</span>  
+<span class="g">He was even allowed to join the conversation.</span>  
 <br>  
 <br>  
 
-<span class="g1">二、警察明白告訴我，</span>  
-<span class="g23">The police officer told me directly,</span>  
+<span class="g">二、警察明白告訴我，</span>  
+<span class="g">The police officer told me directly,</span>  
 <br>  
 
-<span class="g25">這種傷我提告也沒用，</span>   
-<span class="g17">lawsuit would be pointless,</span>  
+<span class="g">這種傷我提告也沒用，</span>   
+<span class="g">lawsuit would be pointless,</span>  
 <br>  
 
-<span class="g19">就只會罰參伍佰塊。</span>  
-<span class="g15">the total compensation would only range from 300 to 500 NTD.</span>  
+<span class="g">就只會罰參伍佰塊。</span>  
+<span class="g">the total compensation would only range from 300 to 500 NTD.</span>  
 <br>  
 
 
@@ -1382,8 +1382,8 @@ Why I let him continue attacking me?
 為何我不還手?   
 Why didn't I fight back?  
 
-<span class="g3">因為他七十幾歲了。</span>  
-<span class="g22">He is over seventy.</span>  
+<span class="g">因為他七十幾歲了。</span>  
+<span class="g">He is over seventy.</span>  
 <br>  
 
 這點我依然不評價。    
@@ -1462,36 +1462,36 @@ Objective Fact:
 
 <br>  
 
-<span class="g15">救護車的人員，</span>  
-<span class="g7">the paramedics(amulance driver)</span>  
+<span class="g">救護車的人員，</span>  
+<span class="g">the paramedics(amulance driver)</span>  
 <br>  
 
-<span class="g7">把我的行李拿下車。</span>  
-<span class="g3">removing my luggage from the ambulance.</span>  
+<span class="g">把我的行李拿下車。</span>  
+<span class="g">removing my luggage from the ambulance.</span>  
 <br>  
 
-<span class="g9">出院後，我在原地找到所有的行李，</span>  
-<span class="g20">After discharge, I found all the luggage where I was discovered.</span>  
+<span class="g">出院後，我在原地找到所有的行李，</span>  
+<span class="g">After discharge, I found all the luggage where I was discovered.</span>  
 <br>  
 
-<span class="g3">除了我的手機，行動電源，證件，</span>  
-<span class="g5">while my phone, power bank, and two forms of identification,</span>  
+<span class="g">除了我的手機，行動電源，證件，</span>  
+<span class="g">while my phone, power bank, and two forms of identification,</span>  
 <br>  
 
-<span class="g6">都被人拿走。</span>  
-<span class="g6">were taken. </span>  
+<span class="g">都被人拿走。</span>  
+<span class="g">were taken. </span>  
 <br>  
 
-<span class="g16">行李裡的所有都被翻出來，扔在地上，</span>  
-<span class="g12">Everything in my luggage had been pulled out and scattered across the ground.</span>  
+<span class="g">行李裡的所有都被翻出來，扔在地上，</span>  
+<span class="g">Everything in my luggage had been pulled out and scattered across the ground.</span>  
 <br>  
 
-<span class="g21">出院前下了好幾天的雨，</span>  
-<span class="g20">It had been raining for several days before my discharge.</span>  
+<span class="g">出院前下了好幾天的雨，</span>  
+<span class="g">It had been raining for several days before my discharge.</span>  
 <br>  
 
-<span class="g10">地上的筆記本只有最上面三頁是濕的</span>  
-<span class="g1">Of the notebook strewn on the ground, only the top three were wet.</span>  
+<span class="g">地上的筆記本只有最上面三頁是濕的</span>  
+<span class="g">Of the notebook strewn on the ground, only the top three were wet.</span>  
 <br>  
 
 我的行李是藍色，裡面東西比較雜。  
@@ -1529,10 +1529,10 @@ My identification was indeed in the black shoulder pack.
 
 </strong>  
 
-<span class="g20">而我的黑色背包，一樣,</span>   
+<span class="g">而我的黑色背包，一樣,</span>   
 That shoulder pack, along with the other black luggage,   
 
-<span class="g4">兩個都被丟包。</span>  
+<span class="g">兩個都被丟包。</span>  
 were discarded.  
 
 
@@ -1671,8 +1671,8 @@ I ignored him due to his age.
 <strong class="rd">沒有後果，有人撐腰，<br>  
 With powerful backing, without consequences,</strong>  
 
-<span class="g22">他們是不會輕易放棄的</span>    
-<span class="g13">With calculated schemes, without intention to stop.</span>   
+<span class="g">他們是不會輕易放棄的</span>    
+<span class="g">With calculated schemes, without intention to stop.</span>   
 <br>   
 
 【 客觀事實 】：  
@@ -1746,11 +1746,11 @@ Objective Fact:
 > then I pinned him to the ground again, and kept him there.  
 > 
 > 然後，他說：    
-> <span class="g21">你完了，我有親戚在當警察。</span>  
+> <span class="g">你完了，我有親戚在當警察。</span>  
 > 
 > He claimed  
 > 
-> <span class="g19">"You are finished! I have relatives in the police force."</span>  
+> <span class="g">"You are finished! I have relatives in the police force."</span>  
 >  
 > 當我跟他確認，  
 > 他剛才是不是說，  
@@ -1864,22 +1864,22 @@ after the conversation was finished,
 
 <br>  
 
-<span class="g7">一轉身，發現對方站在我身後一步之處。</span>    
+<span class="g">一轉身，發現對方站在我身後一步之處。</span>    
 <br>  
 
-<span class="g16">upon turning around, </span>  
+<span class="g">upon turning around, </span>  
 <br>  
   
-<span class="g7">I saw the elderly man, who instigated the whole thing, </span>  
+<span class="g">I saw the elderly man, who instigated the whole thing, </span>  
 <br>  
   
-<span class="g1">standing just one step behind me,</span>  
+<span class="g">standing just one step behind me,</span>  
 <br>  
 
-<span class="g23">監聽著我和兩名員警的對話</span>  
+<span class="g">監聽著我和兩名員警的對話</span>  
 <br>  
 
-<span class="g10">listen in on my conversation with the officers.</span>  
+<span class="g">listen in on my conversation with the officers.</span>  
 <br>  
 
 <br>  
@@ -1976,8 +1976,8 @@ Count the impartial ones among them.
 這種社會代表著什麼大家想過嗎?  
 What does this kind of society imply?  
 
-<span class="g4">這篇文的寫作時序你們很清楚</span>    
-<span class="g5">The timeline of this article is crystal clear for them.</span>  
+<span class="g">這篇文的寫作時序你們很清楚</span>    
+<span class="g">The timeline of this article is crystal clear for them.</span>  
 
 10/25 早上六點依然在超商造謠的警方，  
 Yet, at 6 AM on October 25, the police were still spreading rumors.  
@@ -2032,13 +2032,13 @@ Ever thought about what does our kind of society imply?
 If everything happened all over again, 
 Would I do it again?  
 
-<span class="g25">會。<br>  
+<span class="g">會。<br>  
 Yes.</span>  
 
 無政治裙帶平民無差別級被放著等死這種事,   
-<span class="g7">我依然會咆嘯。</span>  
+<span class="g">我依然會咆嘯。</span>  
 Seeing ordinary people with no political connections indiscriminately left to die,  
-<span class="g1">I would still roar again.</span>    
+<span class="g">I would still roar again.</span>    
 
 但我會充分考慮我的承擔與付出有多少是髒成這樣的東西在享用。
 But I will try very hard to make sure such filth gains nothing from my commitment and sacrifice.</strong>    
@@ -2156,10 +2156,10 @@ we shamelessly deride.
 嗯，非常之大聲。  
 <br>  
 
-<span class="g19">「又開始白目了是不是?」</span>  
+<span class="g">「又開始白目了是不是?」</span>  
 <br>   
 
-<span class="g16">「不會走路了是不是?」</span>   
+<span class="g">「不會走路了是不是?」</span>   
 <br>  
 
 我說過很多次了。  
@@ -2183,7 +2183,7 @@ we shamelessly deride.
 但直到這次，我才試著去理解，  
 <br>  
 
-<span class="g5">人渣以為自己在幹什麼</span>    
+<span class="g">人渣以為自己在幹什麼</span>    
 <br>   
 
 這是我的錯。  
@@ -2199,10 +2199,10 @@ we shamelessly deride.
 他只是低能反成自戀，  
 到了一種非常扭曲的程度呢?    
 
-<span class="g22">他是在承認他在群體裡的地位，狗</span>   
+<span class="g">他是在承認他在群體裡的地位，狗</span>   
 <br>   
 
-<span class="g25">同時他真心相信他確實作出了顯著的卓越貢獻。</span>    
+<span class="g">同時他真心相信他確實作出了顯著的卓越貢獻。</span>    
 <br>  
 
 這兩者是可以同時成立的，  
@@ -2423,7 +2423,7 @@ we shamelessly deride.
 這叫：  
 <br>  
 
-<span class="g5">宰制力</span>  
+<span class="g">宰制力</span>  
 <br>  
 
 你們發動得太快，那兩天我沒與人有任何交集互動，  
@@ -2435,7 +2435,7 @@ we shamelessly deride.
 這叫：  
 <br>  
 
-<span class="g25">言論自由。</span>    
+<span class="g">言論自由。</span>    
 <br>    
 
 浮洲橋，板捷那七十歲多的動手的走狗，江子翠，  
@@ -2443,7 +2443,7 @@ we shamelessly deride.
 有一個共通點：  
 <br>   
 
-<span class="g7">陷我入罪。</span>  
+<span class="g">陷我入罪。</span>  
 <br>    
 
 當根源是我在流浪前已發表與未發表的文字，  
@@ -2451,7 +2451,7 @@ we shamelessly deride.
 
 這也很眼熟。  
 
-<span class="g0">這是我們百姓的「言論自由」。</span>  
+<span class="g">這是我們百姓的「言論自由」。</span>  
 <br>  
 
 對吧。  
@@ -2470,7 +2470,7 @@ we shamelessly deride.
 就已經具有絕對的  
 <br>    
 
-<span class="g25">宰制力。</span>  
+<span class="g">宰制力。</span>  
 <br>    
 
 能讓這樣的你們這麼有毅力的搞事，  
@@ -2526,7 +2526,7 @@ we shamelessly deride.
 如果有為難之處，我能理解。  
 <br>   
 
-<span class="g17">就像我瞭解你們動手害民時的主動惡性一樣。</span>  
+<span class="g">就像我瞭解你們動手害民時的主動惡性一樣。</span>  
 <br>    
 
 說過不只一次，  
@@ -2538,7 +2538,7 @@ we shamelessly deride.
 > 就是想殺人。  
 <br>  
 
-<span class="g18">在那個當下的惡意與惡性高到無以復加，</span>    
+<span class="g">在那個當下的惡意與惡性高到無以復加，</span>    
 <br>  
 
 而你們，  
@@ -2811,7 +2811,7 @@ X<br>
 <strong class="rd">所以，在我抽菸的地方，  
 今天才出現的這張：  
 
-![image_key](./key.jpg)
+
 
 我住三峽前，離開三峽後都沒聽過，  
 就只在三峽出現過的電子鎖公司，  
@@ -2963,38 +2963,38 @@ X<br>
 那自以為在塑造惡人品格的人渣，  
 病根在這裡。  
 
-他們自以為在指揮的方法有三種：
-放話，示威，惡搞你的電子設備。
+他們自以為在指揮的方法有三種：  
+放話，示威，惡搞你的電子設備。  
 
-既然沒上網的電腦/手機也能即時監控，
-那麼，一定不是節點攔截，
-一定是入侵。
+既然沒上網的電腦/手機也能即時監控，  
+那麼，一定不是節點攔截，  
+一定是入侵。  
 
-入侵能作的事有兩種：
-- 竊取資訊，
-- 取得電腦/手機的控制權。
+入侵能作的事有兩種：  
+- 竊取資訊，  
+- 取得電腦/手機的控制權。  
 
-他們遠端控制你手機的時間都不長，
-作法都是為了讓你知道他們能控制你的電子裝置。
+他們遠端控制你手機的時間都不長，  
+作法都是為了讓你知道他們能控制你的電子裝置。  
 
-既然竊取資訊與取得控制權沒有本質上的差別，
+既然竊取資訊與取得控制權沒有本質上的差別，  
 
-他們展示控制權的目的就只是傲慢的示威而已。
-試圖用示威來指揮你，
-本質上跟人渣用大聲喝罵沒什麼兩樣，
-只是形式與態度都更囂張而已。
+他們展示控制權的目的就只是傲慢的示威而已。  
+試圖用示威來指揮你，  
+本質上跟人渣用大聲喝罵沒什麼兩樣，  
+只是形式與態度都更囂張而已。  
 <br>    
 
-當然，這種入侵的主控與被控兩端都只是程式，
-所以主控與被控兩端都是可以被移轉的。
+當然，這種入侵的主控與被控兩端都只是程式，  
+所以主控與被控兩端都是可以被移轉的。  
 
-所以，用入侵的形式，
-僅在初發時能被當成一片拼圖而已，
-之後就不再有身分識別的參考價值了。
+所以，用入侵的形式，  
+僅在初發時能被當成一片拼圖而已，  
+之後就不再有身分識別的參考價值了。  
 
-不是不能識別，是絕對性低落到離宰制力非常遠。
-當然，鑑識是另一回事。
-球員兼裁判也是另一回事。
+不是不能識別，是絕對性低落到離宰制力非常遠。  
+當然，鑑識是另一回事。  
+球員兼裁判也是另一回事。  
 <br>  
 
 感謝這些人。  
@@ -3065,7 +3065,7 @@ X<br>
 <span class="xb">世界的運作方式?</span>    
 <br>  
 
-<span class="g25">你們的運作模式??</span>  
+<span class="g">你們的運作模式??</span>  
 <br>  
 
 笑話!!  
@@ -3127,141 +3127,143 @@ X<br>
 <br>  
 <br>  
 
-適當的發洩有益身心健康。
-怒氣爆炸文字暴走會更糟。
+適當的發洩有益身心健康。  
+怒氣爆炸文字暴走會更糟。  
 
-發洩的誘因是他們在12月8日深夜又搞了一次控制。
+大家運氣不好，我還能取得情緒抑制器。  
+效果減弱中，仍在抑制中。  
+
+發洩的誘因是他們在12月8日深夜又搞了一次控制。  
 <br>  
 
-<span class="g11">人民對侵害人權，從來只會有憤怒。 </span>
-<br> 
+<span class="g">人民對侵害人權，從來只會有憤怒。 </span>  
+<br>  
 
-若任意階當權者有任何其他想像，
-都是想像者個人的重大心理問題。
-通常是比較靠近妄自尊大到相信天賦侵權的那種。
+若任意階當權者有任何其他想像，  
+都是想像者個人的重大心理問題。  
+通常是比較靠近妄自尊大到相信天賦侵權的那種。  
 
 之前那些投放，真是他們搞的? <strong class="rd">誰知道?</strong>  
-照大宗的路數來看，是別人的機率不低，是隔壁的機會不小。
-又或許是大家一起玩會比較開心。
-他們也在裡面，只是數量不多。
+照大宗的路數來看，是別人的機率不低，是隔壁的機會不小。  
+又或許是大家一起玩會比較開心。  
+他們也在裡面，只是數量不多。  
 
-那麼，我的發作是無理由? <strong class="rd">當然有。</strong>
+那麼，我的發作是無理由? <strong class="rd">當然有。</strong>  
 
-<div class="mark">
+<div class="mark">  
 流浪至今，我被拿走兩隻手機，用過3隻手機，<br>  
-換過多個帳號，也不止一次在不登入帳號的狀態下使用。<br> 
+換過多個帳號，也不止一次在不登入帳號的狀態下使用。<br>  
 <br>  
-每一次都會被多種路數的投放定位。<br> 
-<s>我發作之後，就換他們上來投放了。<br> </s>
+每一次都會被多種路數的投放定位。<br>  
+<s>我發作之後，就換他們上來投放了。<br> </s>  
 
-<strong class="rd">18:30 左右寫到這。
+<strong class="rd">18:30 左右寫到這。  
 
-19:20-19:40 之間，我回到圖書館外圍
-迎面走來一對壯年男女
-快要擦肩而過時
-那男的說，不小聲：「挑釁。」
-這是交錯前後，他們唯一說過的話。
-<br>  
-
-<span class="g5">這不是我第一次遇到這種場面。</span>  
+19:20-19:40 之間，我回到圖書館外圍  
+迎面走來一對壯年男女  
+快要擦肩而過時  
+那男的說，不小聲：「挑釁。」  
+這是交錯前後，他們唯一說過的話。  
 <br>  
 
-<span class="g23">這不是我第一次在這種場面聽到「挑釁」。</span>  
+<span class="g">這不是我第一次遇到這種場面。</span>  
 <br>  
 
-我已經有幾週沒將文章更新到網路了。
-
-正常管道沒人能知道我寫了什麼。
-但現實是有人知道我寫了什麼。
-而這群人，將我的文字散佈給髒東西的紀錄非常輝煌。
+<span class="g">這不是我第一次在這種場面聽到「挑釁」。</span>  
 <br>  
 
-至於是不是我誤會或多心，
-是不是又一個「巧合」，
-是不是髒東西，
+我已經有幾週沒將文章更新到網路了。  
 
-讓我們繼續看下去。
-
-只是，戰爭就是這樣，即便一方再克制，
-情勢的進展之速依然不是任何人能夠決定。
-如果有一方的組成過於複雜，
-外內和諧，黑白融洽，上下相賊，
-
-那也沒關係，我們繼續。</strong>
+正常管道沒人能知道我寫了什麼。  
+但現實是有人知道我寫了什麼。  
+而這群人，將我的文字散佈給髒東西的紀錄非常輝煌。  
 <br>  
-<br>)
 
-平台針對<strong class="rd">特定人</strong>進行投放，
-是一個「我能不能，別人行不行」的問題。
+至於是不是我誤會或多心，  
+是不是又一個「巧合」，  
+是不是髒東西，  
 
-各國層峰不會允許隨扈被投放，又不能交出隨扈名單，
-一個國家不能被投放的人物又豈止於層峰隨扈。
+讓我們繼續看下去。  
 
-與此同時，還要擁有更全面的人民控制力，
+只是，戰爭就是這樣，即便一方再克制，  
+情勢的進展之速依然不是任何人能夠決定。  
+如果有一方的組成過於複雜，  
+外內和諧，黑白融洽，上下相賊，  
 
-所以常態是「我能，<strong class="rd">別人不行。</strong>」
-國安是頂大到企業碰不起的帽子。
+那也沒關係，我們繼續。</strong>  
+<br>  
+<br>  
 
-西有藍，東有綠。
-在我們這裡，則是「我能，<strong class="rd">別人也行。</strong>」
+平台針對<strong class="rd">特定人</strong>進行投放，  
+是一個「我能不能，別人行不行」的問題。  
 
-同時，不要忘了他們對我進行的全面監控。
+各國層峰不會允許隨扈被投放，又不能交出隨扈名單，  
+一個國家不能被投放的人物又豈止於層峰隨扈。  
 
-也就是說，在我發作之前，狀況是這樣的：
+與此同時，還要擁有更全面的人民控制力，  
+
+所以常態是「我能，<strong class="rd">別人不行。</strong>」  
+國安是頂大到企業碰不起的帽子。  
+
+西有藍，東有綠。  
+在我們這裡，則是「我能，<strong class="rd">別人也行。</strong>」  
+
+同時，不要忘了他們對我進行的全面監控。  
+
+也就是說，在我發作之前，狀況是這樣的：  
 
 <strong class="rd">明明是他們失職，放人進來對特定人進行投放，  
 他們還樂見其成，看好戲，等著抓被害人的小辮子。</strong>  
 
-要懂人性，心軟最沒用，原諒最沒用，
-你動他就已經結仇，結仇就要一次讓他倒，
-回過頭就換他搞死你，
-好人最辛苦。
+要懂人性，心軟最沒用，原諒最沒用，  
+你動他就已經結仇，結仇就要一次讓他倒，  
+回過頭就換他搞死你，  
+好人最辛苦。  
 
 
-我發作，剛好而已。
-</div>
+我發作，剛好而已。  
+</div>  
 
-證據：
+證據：  
 
-我12月9日清晨發作完，
-當日白天，
+我12月9日清晨發作完，  
+當日白天，  
 
-平台裡充滿密度與總數都相當驚人的
+平台裡充滿密度與總數都相當驚人的  
 
-自殺、憂鬱症、ADHD、NPD 討論文，
-以及繁中語感投放文。
+自殺、憂鬱症、ADHD、NPD 討論文，  
+以及繁中語感投放文。  
 <br>  
 <br>  
 
-17:00 上平台，依然充滿投放文。
-18:30 前開始寫平台投放，離線寫。
-19:30 左右再次上平台。
+17:00 上平台，依然充滿投放文。  
+18:30 前開始寫平台投放，離線寫。  
+19:30 左右再次上平台。  
 
-投放被清空，只剩小貓兩三隻。
+投放被清空，只剩小貓兩三隻。  
 
-樣本數不足以確認。
+樣本數不足以確認。  
 白話文：次數太少，我沒法確定是不是偶然。  
 
-但我能確認這又是一個巧合。
+但我能確認這又是一個巧合。  
 
-證據：
-有這樣一部短影音：
-**「小崩避免大崩」**
-用壓縮氣體製造小雪崩來避免大雪崩。
+證據：  
+有這樣一部短影音：  
+**「小崩避免大崩」**  
+用壓縮氣體製造小雪崩來避免大雪崩。  
 
-我沒手機網路。
-我寫平台投放那段時間，沒連wifi。
+我沒手機網路。  
+我寫平台投放那段時間，沒連wifi。  
 <br>  
 
 <strong class="xb">不要以為外企網路平台是什麼這些人難以觸及的地方。</strong>  
 <br>  
 
+我這兩年被投放過的平台：  
+奇摩首頁，臉書，tiktok。  
 
-我這兩年被投放過的平台：
-奇摩首頁，臉書，tiktok。
-
-這次的平台：
-X。
+這次的平台：  
+X。  
 
 ---
 
@@ -3285,7 +3287,7 @@ Objective Fact:
 這像很忙? 這不是在生事?  
 忙成這樣的人會生事?  
 
-黑白融洽，上下相賊。
+黑白融洽，上下相賊。  
 
 他們非常會抓時機，那天我又是三天沒睡。  
 
@@ -3293,21 +3295,21 @@ Objective Fact:
 
 ---
 
-程度與內容與我開戰所預定相距甚遠。
-停在這也好。
+程度與內容與我開戰所預定相距甚遠。  
+停在這也好。  
 
-我提出了一些，沒提一些，
-碰觸了一些，沒碰觸一些，
-說明了一些，沒說明一些，
-資訊有一些，見識了一些。
+我提出了一些，沒提一些，  
+碰觸了一些，沒碰觸一些，  
+說明了一些，沒說明一些，  
+資訊有一些，見識了一些。  
 
-力道輕了些，
-放過的，多了些。
+力道輕了些，  
+放過的，多了些。  
 
-請和 AI 聊聊。
-關鍵字，可直接複製貼上：
+請和 AI 聊聊。  
+關鍵字，可直接複製貼上：  
 
 五年 違法 政治性 全面監控 total surveillance 
-散佈給法外人士 合法言論 態樣 目的
+散佈給法外人士 合法言論 態樣 目的  
 
 
