@@ -47,15 +47,15 @@ def make_g():
     font-weight:1000;
     text-shadow:
     '''
-        for __ in range(15):
+        for __ in range(randint(5, 15)):
             _css += '''0 0 0.2rem #000,
         '''
         
-        for __ in range(10):
+        for __ in range(randint(5, 10)):
             _css += f'''{offset_2} {color_2},
         '''
         
-        for __ in range(14):
+        for __ in range(randint(5, 15)):
             _css += f'''{offset_3} {color_3},
         '''
         
@@ -68,7 +68,7 @@ def make_g():
     return css
 
 
-def make_bx():
+def make_xb():
     css = []
     for _ in range(25):
         offset_x = random()
@@ -102,17 +102,22 @@ def make_bx():
 css = fcss.read_text(encoding='utf8')
 
 css += make_g()
-css += make_bx()
+css += make_xb()
 
 fcss_final.write_text(css, encoding='utf8')
 
 raw_main = fmain.read_text(encoding='utf8')
-raw_main = raw_main.split('class="g"')
-main = [raw_main.pop(0)]
+final = []
 
-for _ in raw_main:
-    main.append(f'class="g{randint(0, 25)}"')
-    main.append(_)
+for c in ('g', 'xb'):
+    raw_main = raw_main.split(f'class="{c}"')
+    main = [raw_main[0]]
+
+    for _ in raw_main[1:]:
+        main.append(f'class="{c}{randint(0, 25)}"')
+        main.append(_)
     
-main = ''.join(main)
-fmain_final.write_text(main, encoding='utf8')
+    final.append(''.join(main))
+
+final = ''.join(final)
+fmain_final.write_text(final, encoding='utf8')
