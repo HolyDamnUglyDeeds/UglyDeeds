@@ -14,12 +14,13 @@ body {
     color: #ddd;
 }
 
-/* 自動偵測所有包含 fx- 特效 span 的 Markdown 段落，進行螢幕外渲染優化 */
+/* 自動偵測所有包含 fx- 特效 span 的 Markdown 段落，進行螢幕外渲染優化 
 p:has(span[class^="g"]), 
 p:has(span[class*=" g"]) {
   content-visibility: auto;
   contain-intrinsic-size: auto 3rem;
-}
+  mix-blend-mode: screen !important;
+}*/
 
 .g {
     text-shadow:
