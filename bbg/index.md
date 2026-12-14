@@ -16,6 +16,7 @@
 #### [15.流浪：文化中心](https://uglydeeds.bearblog.dev/15/)
 #### [16.流浪：人渣走狗](https://uglydeeds.bearblog.dev/16/)
 #### [17.繼續](https://uglydeeds.bearblog.dev/17/)
+#### [18.城](https://uglydeeds.bearblog.dev/18/)
 
 <br>  
 
