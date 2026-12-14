@@ -12,3 +12,7 @@ Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
 
 我的時間不夠，先發表，再處理排版問題。
 My time is insufficient; publish first, then handle formatting issues.
+
+
+> 建立：2026/12/11
+> 修改：2026/12/14

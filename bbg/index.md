@@ -16,3 +16,14 @@
 #### [15.流浪：文化中心](https://uglydeeds.bearblog.dev/15/)
 #### [16.流浪：人渣走狗](https://uglydeeds.bearblog.dev/16/)
 #### [17.繼續](https://uglydeeds.bearblog.dev/17/)
+
+<br>  
+
+#### [X-1](https://x.com/Holydamn20)
+#### [X-2](https://x.com/UglyDeeds)
+#### [X-3](https://x.com/HolyD_UglyDeeds)
+#### [第一部](https://substack.com/@uglydeeds)
+#### [第二部](https://substack.com/@holydamn)
+
+> 建立：2026/12/11
+> 修改：2026/12/14
