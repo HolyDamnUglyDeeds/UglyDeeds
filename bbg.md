@@ -34,6 +34,7 @@ Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
 #### [X-3](https://x.com/HolyD_UglyDeeds)
 #### [第一部](https://substack.com/@uglydeeds)
 #### [第二部](https://substack.com/@holydamn)
+#### [第三部 (Bear)](https://uglydeeds.bearblog.dev/)
 
 
 > 建立：2026/12/11  
