@@ -1,0 +1,86 @@
+html {
+    background-color: #000;
+    padding-left: 8px;
+}
+
+body {
+    color: #ddd;
+}
+
+strong, b {
+    color: #fff;
+    font-weight:700;
+}
+
+blockquote {
+    border-left: 1px #f00 solid;
+    background: #400;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+}
+
+.mark {
+    text-decoration:italic;
+    font-weight:700;
+    color: #fff;
+    background: #381800;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+}
+
+a {
+    color: #f35;
+}
+
+hr {
+    border-top: 1px solid #f00 !important;
+}
+
+h2 {
+    border-bottom: 1px solid red !important;
+    color: #fff;
+    font-size: 36px;
+}
+
+h3 {
+    border-bottom: 1px solid #800 !important;
+    color: #fff;
+    font-size: 24px;
+}
+
+h4 {
+    border-bottom: 1px solid #800 !important;
+    color: #fff;
+    font-size: 20px;
+}
+
+.gw {
+    color: #000;
+    font-weight:1000;
+    text-shadow:
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        -0.85rem -0.38rem 2rem rgb(131, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0),
+        0.61rem 0.06000000000000005rem 5rem rgb(217, 0, 0);
+}
