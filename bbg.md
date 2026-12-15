@@ -1,42 +1,43 @@
 
-這是橫跨五年，從疫情三級至今，這個國家社會對我進行全面監控 total surveillance，壓制言論自由的紀錄。
-This is a record spanning five years, from Pandemic Level 3 until now, of this country's society conducting total surveillance upon me, suppressing freedom of speech.
+這是橫跨五年，從疫情三級至今，這個國家社會對我進行全面監控 total surveillance，壓制言論自由的紀錄。  
+This is a record spanning five years, from Pandemic Level 3 until now, of this country's society conducting total surveillance upon me, suppressing freedom of speech.  
 
-我的遭遇對許多人來說並不是祕密。
-My situation is no secret to many.
+我的遭遇對許多人來說並不是祕密。  
+My situation is no secret to many.  
 
-這是第三部。
-This is Part 3.
+這是第三部。  
+This is Part 3.  
 
-前兩部在 Substack, 第三部會發在 Bearblog, Astro, HackMD。
-Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
+前兩部在 Substack, 第三部會發在 Bearblog, Astro, HackMD。  
+Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.  
 
-我的時間不夠，先發表，再處理排版問題。
-My time is insufficient; publish first, then handle formatting issues.
+我的時間不夠，先發表，再處理排版問題。  
+My time is insufficient; publish first, then handle formatting issues.  
 
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15  
 
-#### [00.三部曲](https://uglydeeds.bearblog.dev/00/)
-#### [01.恩惠](https://uglydeeds.bearblog.dev/01/)
-#### [02.過去：車禍](https://uglydeeds.bearblog.dev/02/)
-#### [03.過去：疫情](https://uglydeeds.bearblog.dev/03/)
-#### [04.過去：監控](https://uglydeeds.bearblog.dev/04/)
-#### [05.過去：恐嚇](https://uglydeeds.bearblog.dev/05/)
-#### [06.過去：自保](https://uglydeeds.bearblog.dev/06/)
-#### [07..流浪：構陷](https://uglydeeds.bearblog.dev/07/)
-#### [08.流浪：更正式的栽贓](https://uglydeeds.bearblog.dev/08/)
-#### [09.流浪：高雄](https://uglydeeds.bearblog.dev/09/)
-#### [10.流浪：北榮](https://uglydeeds.bearblog.dev/10/)
-#### [11.流浪：惡性](https://uglydeeds.bearblog.dev/11/)
-#### [12.流浪：板車](https://uglydeeds.bearblog.dev/12/)
-#### [13.流浪：板捷](https://uglydeeds.bearblog.dev/13/)
-#### [14.流浪：第四次](https://uglydeeds.bearblog.dev/14/)
-#### [15.流浪：文化中心](https://uglydeeds.bearblog.dev/15/)
-#### [16.流浪：人渣走狗](https://uglydeeds.bearblog.dev/16/)
-#### [17.繼續](https://uglydeeds.bearblog.dev/17/)
-
+#### [00.三部曲](#c00)
+#### [01.恩惠](#c01)
+#### [02.過去：車禍](#c02)
+#### [03.過去：疫情](#c03)
+#### [04.過去：監控](#c04)
+#### [05.過去：恐嚇](#c05)
+#### [06.過去：自保](#c06)
+#### [07.流浪：構陷](#c07)
+#### [08.流浪：更正式的栽贓](#c08)
+#### [09.流浪：高雄](#c09)
+#### [10.流浪：北榮](#c10)
+#### [11.流浪：惡性](#c11)
+#### [12.流浪：板車](#c12)
+#### [13.流浪：板捷](#c13)
+#### [14.流浪：第四次](#c14)
+#### [15.流浪：文化中心](#c15)
+#### [16.流浪：人渣走狗](#c16)
+#### [17.繼續](#c17)
+#### [18.](#c18)
+<a name="cidx"></a>
 <br>  
 
 #### [X-1](https://x.com/Holydamn20)
@@ -45,12 +46,10 @@ My time is insufficient; publish first, then handle formatting issues.
 #### [第一部](https://substack.com/@uglydeeds)
 #### [第二部](https://substack.com/@holydamn)
 
-> 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+> 建立：2026/12/11  
+> 修改：2026/12/15  
+
 
 ## Prompt for translate into English.
 
@@ -76,6 +75,8 @@ Please provide four different versions for me to choose from:
 
 ---
 
+<a name="c00"></a>  
+
 # 三部曲 Episode III
 
 這是第三部。  
@@ -97,23 +98,21 @@ Please provide four different versions for me to choose from:
 **我現在是街友。**   
 <br>  
 
-應觀眾要求：
+*應觀眾要求：*  
 如果想離開，又決定往下讀，請千萬記得：  
-<br>  
 
-**我現在是街友。<span>  
-<br>  
+**我現在是街友。**  
   
 **我只有高中同等學力。**  
 <br>  
+
+*沒力地回應看不懂的觀眾之要求：**
+
+**真不必勉強，沒關係的。**
+<br>  
 <br>  
 
-沒力著回應看不懂的觀眾之要求：
-
-真不必勉強，沒關係的。
-<br>
-
-這是這國家為了**壓制言論自由而迫害人民的五年紀錄。  
+這是這國家為了**壓制言論自由而迫害人民的五年紀錄**。  
 
 迫害包含了五年的政治性違法全面監控 Total Surveillance。    
 包含了持續五年的入侵我的個人電子設備，  
@@ -195,21 +194,22 @@ Linux Debian Live CD/DVD/USB 無用，
 沉默是金。  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15  
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c01"></a>   
 
 ## 恩惠  Favor
 <br>  
 
 有警員當面告訴我，他的職務就是**施加恩惠給民眾**。  
 A police officer told me to my face that his job was to **grant favors to the public**.  
-<br>
+<br>  
 
 **我懇請你們去調勤務密錄器的影片，看完上下文，我懇請你們告訴我，我的理解有誤。**  
 
@@ -217,7 +217,7 @@ A police officer told me to my face that his job was to **grant favors to the pu
 <br>  
 
 同時。  
-Meanwhile, 
+Meanwhile,   
 
 警員還喝斥手機竊案的**被害人陳述**對電視牆的**意見**，連續喝問：**你在找我麻煩是不是? 你在找我麻煩是不是?**  
 The officer also berated the **victim** of the phone theft for **expressing an opinion** about the video wall, repeatedly yelling, **Are you trying to give me trouble? Are you trying to give me trouble?**
@@ -264,22 +264,23 @@ You will encounter the most arrogant civil servants in Taiwan.
 To witness the highest degree of arrogance among Taiwanese civil servants, one may visit a police station in Banqiao and engage in a prolonged conversation.  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
 <br>  
-
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
 <br>  
 
 ## 過去  The Past
+
+<a name="c02"></a>  
 
 ### 車禍  The Scooter Accident
 
 【 客觀事實 】：  
 The cold fact:
-> 酒駕，酒測，登記之類的例行程序之後，警察跟我說的第一件事是：
+> 酒駕，酒測，登記之類的例行程序之後，警察跟我說的第一件事是：  
 > After the breathalyzer, the paperwork, and the routine, the officer's first words were:      
 >
 > **『對方替代役是開救護車的』<br>
@@ -305,7 +306,8 @@ The cold fact:
 >  the officer asked: 'Then...  <br>  
 >
 > **『我就飛出去了』<br>
-> "I flew out,"**  
+> "I flew out,"**   
+>
 > 對不對?    
 > right?  
 >
@@ -326,24 +328,25 @@ How am I supposed to understand what was this?
 又應該怎麼理解「開救護車」這個資訊  
 And How am I supposed to understand the combined signal of "amulance drive"  
 
-與「誘導筆錄」這個動作  
-所聯合傳遞的資訊?   
+與「誘導筆錄」這個動作，所聯合傳遞的資訊?   
 and the "leading statement"?
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c03"></a>   
 
 ### 一切的開始：疫情  The beginning of everything: COVID-19 Pandemic
 
 眾所皆知的疫情事端有多骯髒下流，   
 The sordid nature of what happened during the COVID-19 pandemic had become common knowledge for many now.  
+
 我就不多說。    
 I will not elaborate.  
 
@@ -351,36 +354,59 @@ I will not elaborate.
 重視到無所不用其極，  
 I underestimated the depth of these nations' obsession with the manipulations of public opinion, and the lengths they are willing to go.  
 
-<strong>Everything is permitted.  
+**Everything is permitted**.  
 
 至少這些人是這麼認為的。  
 At least, that is what they believe.  
+
 再骯髒  
 No matter how sordid,  
+
 再下流  
 depraved,   
+
 再下賤  
 or vile.  
+
 都一樣，  
 It is all the same.  
+
 只要他們想  
 As long as they desire it,   
 
-**想下海?**    
+<span style="text-shadow:
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -0.3rem -0.5rem 2rem #800,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00,
+        -1rem 1.2rem 5rem #f00;
+    color: rgb(255, 00, 00);
+    font-weight:1000;">&emsp;&emsp;想下海?&emsp;&emsp;<br>
+"Want her in the trade?"</span>  
+<br>
 
-**"Want her in the trade?"**  
-
-<strong>Everything is permitted.
+**Everything is permitted.**
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c04"></a>  
 
 ### 監控  Digital Panopticon / Targeted total surveillance
 <br>
@@ -393,43 +419,33 @@ The cold fact.
 > 
 > **持續到現在。**    
 > **persistent, uninterrupted, ongoing surveillance and dissemination is sustained, even now.**   
-> <br>  
 > 
 > **我在電子設備裡輸入的「每一個字」，**  
-> **Every single words I type, **  
-> <br>  
+> **Every single words I type,**  
 > 
 > **我的私人筆記，**  
 > **each of my personal notes,**  
-> <br>  
 > 
 > **我的私人寫作，**  
 > **all my persional writings,**  
-> <br>  
 > 
 > **我的私人通訊，**  
-> **all my private conversations and communications, **  
-> <br>  
+> **all my private conversations and communications,**  
 > 
 > **而且是雙向散佈，**  
 > **Is disseminated bidirectionally,**  
-> <br>  
 > 
 > **我的私人數位內容，**  
 > **All my private digital info and ontent,**  
-> <br>  
 > 
 > **我的物理位置，**  
-> **my each and every location,  **  
-> <br>  
+> **my each and every location,**  
 > 
 > **我的舉止與言論**  
-> **all my actions and words, **  
-> <br>  
+> **all my actions and words,**  
 > 
 > **全部都會被散佈**  
-> **s dissemiated. **  
-> <br>  
+> **s dissemiated.**  
 > <br> 
 >
 > **甚至是跨國散佈**  
@@ -460,24 +476,19 @@ I don't know if anyone has ever submitted any differing opinions.
 
 我只知道     
 But I know, 
-<br>
 <br>    
 
 **從疫情到現在**   
-**Since the COVID-19 pandemic, **    
-<br>  
+**Since the COVID-19 pandemic,**    
 
 **監控與散佈這件事**   
-**the surveillance and disseminations, **    
-<br>  
+**the surveillance and disseminations,**    
 
 **從來不曾被阻止**    
 **never stopped,**     
-<br>  
 
 **從來不曾被改變**    
 **never changed.**      
-<br>  
 <br>  
 
 【 客觀事實 】：
@@ -486,42 +497,38 @@ But I know,
 > 
 > **我是什麼身份**  
 > **who I am and what I am,**  
-> <br>   
 > 
 > **我作過什麼**  
 > **what I have done, **  
-> <br>   
 > 
 > **我沒作過什麼**  
 > **what I have never done, **  
-> <br>   
 > 
 > **我堅守著什麼**  
 > **and what I hold like oaths.**  
-> <br>   
 > 
 > **你們一個個、一群群又是什麼身份**  
 > **Each and every one of you, what authority or office do you even claim?**  
-> <br>   
 > 
 > **你們一個個，一群群，**  
 > **Each and every one of you,  **  
-> <br>   
 > 
 > **又都堅持著，到處幹著些什麼**  
-**While posturing in your official capacities, what filth and illegal atrocities do you persistently spread everywhere?**  
+> **While posturing in your official capacities, what filth and illegal >atrocities do you persistently spread everywhere?**  
+
 <br>   
 <br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c05"></a>  
 
 ### 恐嚇  intimidation
 <br>  
@@ -535,11 +542,11 @@ during and after the pandemic，
 除了監控，除了完全符合字面意義的    
 aside from the surveillance, aside from the literal  
 
-**殺氣騰騰的，   
- **lethal menace and murderous intent,   
+**殺氣騰騰的，**  
+lethal menace and murderous intent,   
 
-**肅殺至極的,    
-**utterly chilling,   
+**肅殺至極的,**  
+utterly chilling,   
 
 還有居家的即時嗆聲與  
 there were also real time threats at my home,  
@@ -548,6 +555,7 @@ there were also real time threats at my home,
 **一波又一波的**  
 **wave upon wave of**   
 <br>  
+
 **黑色恐嚇**  
 **black terror.**  
 <br>  
@@ -562,16 +570,15 @@ when you are an ordinary citizen with an impeccably clean record and a completel
 <br>  
 
 **正因為，就因為**  
-**precisely because, simply because **  
-<br>  
+**precisely because, simply because**  
+
 **你是身家清白，背景乾淨單純的**  
-**you are an ordinary citizen **  
+**you are an ordinary citizen**  
 <br>  
  
 **普通民眾**  
-**with an impeccably clean record and a completely untainted background, **  
+**with an impeccably clean record and a completely untainted background,**  
 <br>  
-
 
 面對黑白兩邊，與來自於情治單位的肅殺與恐嚇，  
 facing the yielding hostility, chilling and intimidation from both the underworld and the authorities, plus the intelligence and security agencies,
@@ -583,24 +590,23 @@ compounded by
 
 **絲毫不掩飾**  
 **unmasked**    
-<br>  
 
 **明擺著的黑白勾結**  
 **collusion between officials and criminals,**  
-<br>  
 
 你該怎麼辦?  
 what are you supposed to do?  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c06"></a>  
 
 ### 自保  Thwart
 <br>
@@ -611,26 +617,22 @@ Do not forget.
 當時還有，   
 There were   
 
-在網路上到處緊跟著你的     
-**活摘器官的廣告**     
+在網路上到處緊跟著你的**活摘器官的廣告**     
 **organ harvesting advertisements** tracking you online.   
 <br>  
-<br>
 
 **對 !**    
-**Correct. **    
-<br>  
+**Correct.**    
+
 **是廣告。**    
 **Advertisements.**      
-<br>  
-<br>  
 
 **是他們的投放**   
 **Their deployment.**   
-<br>  
+
 **是他們在張羅**  
 **Their arrangement.**   
-<br>  
+
 **是他們在組織**  
 **Their organization.**   
 <br>  
@@ -648,18 +650,20 @@ Aside from trying not to fall into their hands.
 你還能怎麼辦 ?  
 What's your last ditch?
 <br>  
-
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
-
-> 建立：2026/12/11
-> 修改：2026/12/14
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
+[< Back to Index >](#idx)  
+
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
 ## 流浪  Drift
 <br>  
+
+<a name="c07"></a>  
 
 ### 構陷  
 <p class="eh3">The Setup</p>
@@ -678,6 +682,7 @@ Objective Facts:
 >
 > 我回應了民眾的善意。  
 > I responded to the perceived goodwill.
+
 <br>
 
 然後，你們作了什麼?  
@@ -703,7 +708,7 @@ Prolonged hunger.
 
 **你吐完，**  
 **你清理完穢物後，**  
-**After cleaning the filth, **  
+**After cleaning the filth,**  
 <br>  
 
 **你忘了這事。**  
@@ -723,28 +728,22 @@ Prolonged hunger.
 <br>  
 
 **然後，**  
-**Then, **  
-<br>  
+**Then,**  
 
 **你們一個又一個，**  
 **each of you,**  
-<br>  
 
 **在趁人之危之後，**  
-**taking advantage of the situation, **  
-<br>  
+**taking advantage of the situation,**  
 
 **還繼續作了什麼?**  
 **what did you do?**  
-<br>  
 
 **到處作了什麼?**  
 **What did you do around me?**  
-<br>  
 
 **到處跟著我去散佈謠言，**  
-**Following me everywhere to spread rumors. **  
-<br>  
+**Following me everywhere to spread rumors.**  
 
 **很有本事??**  
 **You consider that an achievement?**  
@@ -759,7 +758,6 @@ I was lenient due to the eldest daughter's situation.
 
 **我寬容的是那大女兒**  
 **I was lenient to the daughter,**  
-<br>  
 
 **不是你們這些指使大女兒的髒東西**  
 **not the filth ordering her.**  
@@ -770,25 +768,26 @@ I was lenient due to the eldest daughter's situation.
 The daughter stated explicitly:
 <br>  
 
-**是警察要她這麼作的  
-**The police ordered her to do that.  
+**是警察要她這麼作的**  
+**The police ordered her to do that.**  
 <br>  
 
 這些年，我被迫學會的，最重要的事，是：  
 The most important thing I have been forced to learn these years:  
 
 只要在板橋，就是會一直有嫁禍、栽贓、構陷  
-As long as staying in Banqiao, there will always be next planting the blame, framing, and setup
+As long as staying in Banqiao, there will always be next planting the blame, framing, and setup  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15
+
+<br>  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c08"></a>  
 
 ### 更正式的栽贓  Institutionalized Defamation
 <br>  
@@ -835,28 +834,22 @@ Objective Facts:
 > They ignored me of course.  
 > <br>  
 >
-> **沒發生過的事**  
-> **他們就是不可能有證據**  
+> **沒發生過的事, 他們就是不可能有證據**  
 > **It's simply impossible for them to produce evidence for a theft that ever occurred.**  
+
 <br>  
 <br>  
 
-此後，無論我到哪裡，  
-只要重複出現在同一場合，  
-就能看見那裡的店員態度丕變。  
+此後，無論我到哪裡，只要重複出現在同一場合，就能看見那裡的店員態度丕變。  
 Afterward, the attitude of staff always shifted wherever I appeared more than once.  
 
 在台中，    
 In Taichung,   
-<br>  
 
 **從超商店員口中得知，**  
 **I learned from the convenience store clerks,**  
-<br>  
 
-**他們甚至還提早，**  
-**趕在我抵達超商之前**  
-**先去造謠。**  
+**他們甚至還提早，趕在我抵達超商之前先去造謠。**  
 **they disseminated defamatory information about me before I had even arrived.**  
 <br>  
 <br>  
@@ -865,47 +858,38 @@ In Taichung,
 Objective Facts:  
 
 > 直到我出院後，回到板橋，看見超商店員拿起掛在脖子上的3c產品，在我看得見的地方，  
-> <br>  
 >
-> **照著念**    
-> <br>  
-
+> <strong>照著念</strong>    
+>   
 > In Banqiao, after hospitalization, I observed an convenience store employee reading from a device in the plain view:    
-> <br>  
 >
-> **「超商慣竊出沒，請嚴加提防：  
-> **"Warning: Habitual convenience store thief."   
+> <strong>「超商慣竊出沒，請嚴加提防</strong>：  
+> <strong>"Warning: Habitual convenience store thief."</strong>   
 >
 > 詳細用詞我忘了，大意如此。  
-> 但超商慣竊這四個字我記得很清楚。  
+> 但**超商慣竊**這四個字我記得很清楚。  
 > The phrase was delivered slowly and loudly to ensure it was heard.  
 > The term "habitual thief" was too clear to be mistakable.   
 
 <br>    
 
-
-
 **這些人全台全場緊迫盯人**  
-**They tailed and surveilled me everywhere I go, **  
-<br>  
+**They tailed and surveilled me everywhere I go,**  
 
 **他們很清楚我從沒偷過東西**  
 **They know I have never stolen. **  
-<br>  
 
 **但這些人就是這樣公然造謠。**  
 **They disseminated their lies anyway.**  
 <br>  
 <br>  
 
-
 在石門的超商，還有店員跑到我旁邊，用我聽得到的音量自言自語道：  
 In Shimen, the clerk even walk beside my seat and whisper with the voice I can here very clearly:   
 <br>  
 
 **你怎麼還沒被警察抓走？**  
-**why haven't you been arrested yet? **  
-<br>  
+**why haven't you been arrested yet?**  
 <br>  
 
 原因一樣很單純
@@ -940,16 +924,14 @@ Objective Fact:
 **Because he has been told I am a habitual convenience store thief.**  
 <br>  
 
-<br>  
-
-數月前不曾如此， 
+數月前不曾如此，   
 It wasn't like this months ago.    
 
 這代表這些髒東西現在仍在造謠。  
 It proves the filth are still disseminating their fabricated stories.   
+<br>
 
-
- 也是。  
+也是。  
 It's understandable.  
 
 連設計害人的事都幹得出來了，  
@@ -958,25 +940,24 @@ For those capable of orchestrating framing, shifting blame, and setup,
 連精神狀態不佳的女子都在指使了，  
 for those capable of exploiting mentally fragile women,  
 
-這種造謠，對這些人來說，  
-算什麼?  
+這種造謠，對這些人來說，算什麼?  
 spreading rumors and lies means nothing to them.  
 
-原本我百思不得其解，還以為這些人就只因為我在桃園浩克事件時，曾很堅定的寫下指責當時員警的文字。  
+原本我百思不得其解，還以為這些人就只因為我在桃園浩克事件時，  
+曾很堅定的寫下指責當時員警的文字。  
 I thought this stemmed from my criticism of the police during the Taoyuan Hulk incident.  
 
-後來才發現，  
-不，  
-I was wrong.  
+後來才發現，不，  
+I was wrong.    
 
 這些人，就只是單純的，  
-They simply 
+They simply   
 
-配得上這社會，  
-fit this society,   
+配得上這社會，    
+fit this society,    
 
-配得上這世道，  
-fit this state of world,  
+**配得上這世道**，  
+**fit this state of world**,  
 
 配得上這政局，  
 fit this political landscape.  
@@ -994,14 +975,12 @@ in this country,
 this is called "fit the true qualification of their uniform.
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c09"></a>  
 
 ### 高雄 Kaohsiung
 <br>  
@@ -1045,14 +1024,12 @@ The general public can't imagine
 how rare this kind of restraint is.  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c10"></a>  
 
 ### 北榮  Taipei Veterans General Hospital
 <br>  
@@ -1179,14 +1156,12 @@ But consequences are indeed absent.**
 **Physicians are cheerfully brainstorming justifications for ICU admissions. This will not be the last time either.**  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c11"></a>  
 
 ### 惡性  Malicious Nature  
 
@@ -1496,14 +1471,12 @@ Objective Fact Four:
 居然可以有好幾個。  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c12"></a>  
 
 ### 板車 Banqiao Station
 <br>  
@@ -1560,14 +1533,12 @@ active group performing acts divorced from reality with confidence will sear a p
 **centered on law enforcement.**  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c13"></a>  
 
 ### 板捷 Banqiao MRT Station
 <br>  
@@ -1675,14 +1646,12 @@ not just matter of opinion.
 Please consider I do mention the current political climate.
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c14"></a>  
 
 ### 第四次 the Fourth Instance
 <br>  
@@ -1839,14 +1808,12 @@ By the way, the paramedic was from the New Taipei City Fire Department.
 This is the fourth instance.  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c15"></a>  
 
 ### 文化中心(江子翠圖書館) Cultural Center (Jiangzicui Library)
   
@@ -2222,14 +2189,12 @@ I found myself not surprised at all.
 This is the fifth time.  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
 > 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c16"></a>  
 
 ### 人渣走狗 Scumbags And Lackeys
 
@@ -2912,43 +2877,41 @@ X<br>
 你一追問，他當場改口成一段，  
 **這是巧合。  
 
-善心證人**是巧合。  
+善心證人**是巧合**。  
 
 板捷動手老人渣的第一次接觸，  
 是擺出你們的自欺欺人陷阱，  
-**也是巧合。  
+**也是巧合**。  
 
 我只見過那圖書館人渣大聲罵兩次，  
-就我說的這兩次，**這是巧合。  
+就我說的這兩次，**這是巧合**。  
 
-所謂超商造謠，**全是巧合。  
-正德是巧合，高雄親戚**是巧合，  
+所謂超商造謠，**全是巧合**。  
+正德是巧合，高雄親戚**是巧合**，  
 網路投放**全是巧合，  
 那晚有人對街友施行搭訕美人計，不同地點，兩次。  
-只是碰巧對象都是我，**是巧合。  
+只是碰巧對象都是我，**是巧合**。  
 
-黑釣魚**是巧合。  
-即時嗆聲**是巧合。  
-浮洲橋**是巧合。  
+黑釣魚**是巧合**。  
+即時嗆聲**是巧合**。  
+浮洲橋**是巧合**。  
 
-又是那個騙我簽文件的家庭**是巧合。  
-大女兒**是巧合。  
+又是那個騙我簽文件的家庭**是巧合**。  
+大女兒**是巧合**。  
 <br>  
 
-**江子翠的一切都是巧合。  
+**江子翠的一切都是巧合**。  
 <br>  
 
 對吧。
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
-<br>  
+> 建立：2026/12/11  
+> 修改：2026/12/15
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)
-<br>  
+<a name="c17"></a>  
 
 ## 繼續  Go on
 
@@ -3601,10 +3564,15 @@ Evenly,
 we shamelessly deride.  
 <br>  
 
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/11
-> 修改：2026/12/14
+> 建立：2026/12/11  
+> 修改：2026/12/15  
+
+<br>  
+
+<a name="c18"></a>    
+
 當是 A，當然可以有 B。  
 當是 A，想同時有 B、C、D 正經不容易。  
 當同時有 B 到 F，甚至還有 G、H，  
@@ -3879,6 +3847,6 @@ we shamelessly deride.
 **我們在短短二十年內。**  
 <br>  
 <br>  
-[< Back to Index >](https://uglydeeds.bearblog.dev/index/)  
+[< Back to Index >](#idx)  
 
-> 建立：2026/12/14
+> 建立：2026/12/15
