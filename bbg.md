@@ -34,11 +34,19 @@ Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
 #### [X-3](https://x.com/HolyD_UglyDeeds)
 #### [第一部](https://substack.com/@uglydeeds)
 #### [第二部](https://substack.com/@holydamn)
-#### [第三部 (Bear)](https://uglydeeds.bearblog.dev/)
+#### <font color="#f35">第三部：</font> &emsp; [Bear Blog](https://uglydeeds.bearblog.dev/) &emsp; [HackMD]()  
+
+<br>  
+<br>  
+
 
 
 > 建立：2026/12/11  
 > 修改：2026/12/15  
+
+<br>  
+<br>  
+<br>  
 
 
 ## Prompt for translate into English.
@@ -191,6 +199,7 @@ Linux Debian Live CD/DVD/USB 無用，
 
 <br>  
 <br>  
+<br>  
 
 <a id="c01"></a>   
 
@@ -261,6 +270,7 @@ To witness the highest degree of arrogance among Taiwanese civil servants, one m
 
 <br>  
 <br>  
+<br>  
 
 ## 過去  The Past
 
@@ -329,6 +339,7 @@ and the "leading statement"?
 
 <br>  
 <br>  
+<br>  
 
 <a id="c03"></a>   
 
@@ -379,6 +390,7 @@ As long as they desire it,
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -503,6 +515,7 @@ But I know,
 
 <br>  
 <br>  
+<br>  
 
 <a id="c05"></a>  
 
@@ -581,6 +594,7 @@ what are you supposed to do?
 
 <br>  
 <br>  
+<br>  
 
 <a id="c06"></a>  
 
@@ -633,6 +647,7 @@ What's your last ditch?
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -760,6 +775,7 @@ As long as staying in Banqiao, there will always be next planting the blame, fra
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -958,6 +974,7 @@ in this country,
 
 <br>  
 <br>  
+<br>  
 
 <a id="c09"></a>  
 
@@ -1002,6 +1019,7 @@ The general public can't imagine how rare this kind of restraint is.
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -1123,6 +1141,7 @@ But consequences are indeed absent.**
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -1417,7 +1436,8 @@ Objective Fact Four:
 > 修改：2026/12/15
 
 <br>
-<br>
+<br>  
+<br>  
 
 <a id="c12"></a>  
 
@@ -1478,6 +1498,7 @@ active group performing acts divorced from reality with confidence will sear a p
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -1589,6 +1610,7 @@ Please consider I do mention the current political climate.
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -1748,6 +1770,7 @@ This is the fourth instance.
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -2126,6 +2149,7 @@ This is the fifth time.
 > 建立：2026/12/11  
 > 修改：2026/12/15
 
+<br>  
 <br>  
 <br>  
 
@@ -2823,6 +2847,7 @@ line today、yahoo、youtube、X
 
 <br>  
 <br>  
+<br>  
 
 <a id="c17"></a>  
 
@@ -3505,6 +3530,7 @@ we shamelessly deride.
 
 <br>  
 <br>  
+<br>  
 
 <a id="c18"></a>    
 
@@ -3512,7 +3538,6 @@ we shamelessly deride.
 當是 A，想同時有 B、C、D 正經不容易。  
 當同時有 B 到 F，甚至還有 G、H，  
 就很難說服人真是 A。  
-<br>  
 <br>  
 
 ## 野史
