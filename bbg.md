@@ -962,8 +962,8 @@ fit this society,
 配得上這政局，  
 fit this political landscape.  
 
-卻配不上他們的制服而已。  
-They just do not fit their uniform.  
+**卻配不上他們的制服**而已。  
+**They just do not fit their uniform**.  
 
 又或許，其實，  
 Or perhaps, actually,  
@@ -971,14 +971,17 @@ Or perhaps, actually,
 在這國家，  
 in this country,   
 
-這才叫配得上身份。  
-this is called "fit the true qualification of their uniform.
+**這才叫配得上身份**。  
+**this is called "fit the true qualification of their uniform**.
 <br>  
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
 
 <a name="c09"></a>  
 
@@ -1011,23 +1014,20 @@ The absurdity of Kaohsiung's hospitals is negligible compared to my recent years
 如果你對高雄知名大型醫院的印象不佳，   
 If you've had bad experiences with major hospitals in Kaohsiung,  
 
-我必需說公道話，  
-in all fairness,   
+我必需說公道話，真的，他們算是非常有分寸了。  
+in all fairness, they are restraint.  
 
-真的，他們算是非常有分寸了。  
-they are restraint.  
-
- 你沒有辦法想像，    
-The general public can't imagine  
-
-這種分寸到底有多難得。  
-how rare this kind of restraint is.  
+你沒有辦法想像，這種分寸到底有多難得。  
+The general public can't imagine how rare this kind of restraint is.  
 <br>  
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
 
 <a name="c10"></a>  
 
@@ -1047,19 +1047,15 @@ It took a respiratory and cardiopulmonary arrest of eight minutes for the attend
 我不相信一個急診醫師見到病患身上有幾十公斤的水腫，聽到病患主張不能躺，看見心電圖的嚴重心律不整，  
 It is irrational for an ER physician to observe massive edema and severe arrhythmia,   
 
-可以合理的作出，  
-ignore a patient's warning,   
-
-要求病患儘量躺低一點的指示與強硬要求。
-and forcibly insist they lie flat.  
-
-
-**事實證明，**  
-**The outcome was immediate: **  
+可以合理的作出，要求病患儘量躺低一點的指示與強硬要求。    
+ignore a patient's warning, and forcibly insist they lie flat.  
 <br>  
 
-**我躺下不到五分鐘，**  
-**就停止呼吸心跳了。**  
+**事實證明，**  
+**The outcome was immediate:**  
+<br>  
+
+**我躺下不到五分鐘，就停止呼吸心跳了。**  
 **cardiopulmonary arrest within five minutes. **  
 <br>  
 
@@ -1067,27 +1063,17 @@ and forcibly insist they lie flat.
 **No one was held accountable.**  
 <br>  
 
-**在ICU的凌虐，**  
-**身上傷痕累累，**  
-**也沒人為此負責。**  
+**在ICU的凌虐，身上傷痕累累，也沒人為此負責。**  
 **Neither the abuse nor visible physical scarring in the ICU,**  
 <br>  
 
-**在浮洲橋的構陷，**  
-**nor the entrapment at Fuzhou Bridge,**  
+**在浮洲橋的構陷，也沒人為此負責。**   
+**nor the entrapment at Fuzhou Bridge, no one had ever incurred any responsibility.**  
 <br>  
 
-**也沒人為此負責。**  
-**no one had ever incurred any responsibility.**  
-<br>  
-
-
-**新陳代謝科醫師不經照會在自行醫治心臟，**  
-**A metabolism specialist treating a heart without multidisciplinary consultation**  
-<br>  
-
-**也不必負責。**  
-**is similarly exempt from accountability.**  
+**新陳代謝科醫師不經照會在自行醫治心臟也不必負責。**    
+**A metabolism specialist treating a heart without multidisciplinary consultation  
+is similarly exempt from accountability.**  
 <br>  
 
 
@@ -1108,9 +1094,11 @@ Simply because I did not yield.
 
 就因為我認為人民沒有必要對自己合法正常合情理的言論承擔任何額外的，被加諸，被要求的極抽象政治責任。  
 Because I reject the notion that citizens must bear abstract political liabilities for lawful and reasonable speech.  
+<br>  
 
 白話文 ：我只是三級時在網路發表評價，就跟大家一樣，  
 In short: I posted an opinion during Level 3, as everyone did.   
+<br>  
 
 當時入局不是我求來的。    
 I did not seek this involvement.  
@@ -1141,9 +1129,7 @@ No one is ever responsible for anything.
 **Doctors violate ethics and law. **  
 <br>  
 
-**當這整件事曾參與的人，**  
-**人人濫權卻人人無責，**  
-**因為沒人有後果，**  
+**當這整件事曾參與的人，人人濫權卻人人無責，因為沒人有後果，**  
 **Power is being abused by everyone involved in my incidents
 But consequences are indeed absent.**  
 <br>  
@@ -1158,8 +1144,11 @@ But consequences are indeed absent.**
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
 
 <a name="c11"></a>  
 
@@ -1246,14 +1235,8 @@ But consequences are indeed absent.**
 <br>  
 
 **次數多到你忘不了，**   
-<br>  
-
 **次數多到你沒法誤會，**  
-<br>  
-
 **頻率高到你忘不了，**  
-<br>  
-
 **頻率高到你誤會不了：**  
 <br>    
 
@@ -1281,11 +1264,7 @@ But consequences are indeed absent.**
 【 客觀事實 一 】：  
 Objective Fact One:  
 
-> 眾所皆知  
-> 
-> 從疫情開始，到流浪之前，    
-> 
-> 我試過：  
+> 眾所皆知，從疫情開始，到流浪之前，我試過：  
 > Debian with local repostries   
 > Live Debian cd / dvd / usb   
 > Android factory reset  
@@ -1293,9 +1272,8 @@ Objective Fact One:
 > 
 > 加上  
 > 
-> 從 bios / cmos 關閉 wifi  
-> 不連接網路線  
-> 關閉 router  
+> 從 bios / cmos 關閉 wifi，  
+> 不連接網路線，關閉 router  
 > 飛航模式  
 > 不裝 sim 卡    
 > 在家裡的任意位置，任意角度打字  
@@ -1304,15 +1282,14 @@ Objective Fact One:
 > <br> 
 > 
 > **連搬家都阻止不了他們的竊取我的隱私與文字**  
+
 <br>    
 
 這會是警方的能力嗎？  
-
 這麼作的理由是什麼？  
 <br>  
 
 **我當時所作的**  
-<br>  
 
 **不過就是在網路針對時事新聞發表意見而己**  
 <br>  
@@ -1331,18 +1308,12 @@ Objective Fact Two:
 大家還記得那傲慢且低能至極的  
 
 **7人投票評價人民意見**  
-<br>  
 
 與  
-<br>  
 
-**低能復囂張到極點的票數挽回訓斥**  
-<br>  
-
-嗎 ?  
+**低能復囂張到極點的票數挽回訓斥**嗎 ?  
 
 這會是警方的任務嗎？  
-<br>  
 <br>  
 
 哦，對了，後面會提到。  
@@ -1365,7 +1336,7 @@ Objective Fact Four:
 > 
 > 以及，  
 > 
-> **他們知道我在家作什麼**  
+> **他們知道我在家作什麼**。  
 > <br>  
 > 
 > **人渣知道深夜時我家裡的光源只有一盞桌燈與電腦螢幕**  
@@ -1382,24 +1353,19 @@ Objective Fact Four:
 > 我在家，  
 > 當我在電視看見警方破獲市值 2 億元的毒品時，  
 > 他們用力敲擊地板 / 牆壁的即時示威嗎 ？  
-<br>
-> 
-就算《客觀事實二》對我宣稱我被竊取的文字只有少數人能看見，  
-其實是假傳聖旨的
 
-**人渣**  
+<br>  
+
+就算《客觀事實二》對我宣稱我被竊取的文字只有少數人能看見，  
+其實是假傳聖旨的**人渣**  
 <br>  
 
 **在台灣，持續用 youtube 投放是警方辦得到的事？**  
 <br>  
 
-同時，   
-
-電視播放警方破獲兩億毒品的新聞時的即時嗆聲示威**  
-<br>  
-
-跟警方無關 ？  
-
+同時，
+電視播放警方破獲兩億毒品的新聞時的即時嗆聲示威  
+**跟警方無關 ？**  
 <br>  
 <br> 
 
@@ -1430,11 +1396,10 @@ Objective Fact Four:
 沒什麼值得被理解。  
 沒什麼值得被同情。  
 
-**你就跟脅迫你的人擁有<strong>同樣的惡性。  
+你就跟脅迫你的人擁有<strong>同樣的惡性</strong>。  
 <br>  
 
 **你就跟他們一樣可惡**  
-<br>  
 <br>  
 
 所以，我們不必去深究，也不必去探明，  
@@ -1443,14 +1408,13 @@ Objective Fact Four:
 我換全新手機後一樣被監控，  
 
 到底是不是警方的能力或作為，或自主意願。    
-
 制服不僅代表權力，同時還代表著責任與義務。  
 <br>  
 
 心智脆弱的女子能說出那是警察要她作的。  
 旁邊能有人搭腔說這是她無法抗拒的壓力，不該苛責。  
 
-在中壢能夠在我在手機輸入"跟監的人渣層出不窮"的隔天，  
+在中壢能夠在我在手機輸入**跟監的人渣層出不窮**的隔天，  
 人渣消失得乾乾淨淨，換員警層出不窮。  
 
 在中壢能跟去正德造謠。  
@@ -1465,7 +1429,7 @@ Objective Fact Four:
 在10月25日能對文化路統一超商造謠。    
 
 其他都是附加，  
-這些就已還夠。  
+這些就已足夠。  
 
 當然，後來大家會發現，這種「光憑這點就已經足夠」的東西，
 居然可以有好幾個。  
@@ -1473,8 +1437,11 @@ Objective Fact Four:
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>
+<br>
 
 <a name="c12"></a>  
 
@@ -1490,17 +1457,14 @@ Objective Fact:
 
 > **他們很清楚所謂慣竊是他們栽贓的**  
 > **They planted the "habitual theft".**  
-> <br>  
+> 
 > **但他們血口噴人噴到連自己都信了**  
 > **They lie to the point of self-delusion.**  
-> <br>  
 > 
 > **They start to believe it is true. **  
-> <br>  
 > 
 > **他們持續對著你設下一個又一個的偷竊便利局，**  
 > **They continue to set traps for real habitual thieves to try to catch you steal while acting disgusted by habitual thieves.**  
-> <br>  
 >
 > **還會對你擺出對慣竊衊視的姿態，**  
 > **They even display the disdain reserved for habitual thieves.**  
@@ -1535,8 +1499,12 @@ active group performing acts divorced from reality with confidence will sear a p
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
+
 
 <a name="c13"></a>  
 
@@ -1553,7 +1521,7 @@ Objective Fact:
 > 之所以知道那是條走狗， 
 > I know he is a lackey   
 > 
-> 是因為第一次接觸，他就玩了一手自以為我是慣竊的設局。 
+> 是因為第一次接觸，他就玩了一手自以為我是慣竊的設局。   
 > because his first move was a "habitual thief" setup, 
 > 
 > 就跟那些人一樣白痴那種。  
@@ -1564,40 +1532,32 @@ Objective Fact:
   
 <br>
 
-第二次報警，第三次對我動手，
-我覺得有兩件事非常不對勁。  
+第二次報警，第三次對我動手，我覺得有兩件事非常不對勁。  
 During the second report, the third attack, two significant concerns arose:  
 <br>  
 
 **一、動手打人的，**  
 **First, the attacker**  
-<br>  
 
 **居然可以站在警察後方兩步之處，**  
 **was permitted to stand 2 steps behind the officers**  
-<br>  
 
 **全程監聽警察和被害人的對談。** 
 **and listen in on the entire conversation between myself and the police. **  
-<br>  
 
 **甚至還參與對談。**  
 **He was even allowed to join the conversation.**  
 <br>  
-<br>  
 
 **二、警察明白告訴我，**  
 **The police officer told me directly,**  
-<br>  
 
 **這種傷我提告也沒用，**   
 **lawsuit would be pointless,**  
-<br>  
 
 **就只會罰參伍佰塊。**  
 **the total compensation would only range from 300 to 500 NTD.**  
 <br>  
-
 
 【 客觀事實 】：
 Objective Fact:
@@ -1646,10 +1606,16 @@ not just matter of opinion.
 Please consider I do mention the current political climate.
 <br>  
 
+<br>  
+
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
+
 
 <a name="c14"></a>  
 
@@ -1680,7 +1646,7 @@ Coincidentally, I remember what happened on the ambulance.
 非常巧，我看見了我應該看見的事。  
 Very coincidentally, I saw what I was meant to see.  
  
-
+<br>  
 <br>
 
 【 客觀事實 】：  
@@ -1709,7 +1675,6 @@ Objective Fact:
 
 **救護車的人員，**  
 **the paramedics(amulance driver)**  
-<br>  
 
 **把我的行李拿下車。**  
 **removing my luggage from the ambulance.**  
@@ -1717,15 +1682,12 @@ Objective Fact:
 
 **出院後，我在原地找到所有的行李，**  
 **After discharge, I found all the luggage where I was discovered.**  
-<br>  
 
 **除了我的手機，行動電源，證件，**  
 **while my phone, power bank, and two forms of identification,**  
-<br>  
 
 **都被人拿走。**  
 **were taken. **  
-<br>  
 
 **行李裡的所有都被翻出來，扔在地上，**  
 **Everything in my luggage had been pulled out and scattered across the ground.**  
@@ -1733,7 +1695,6 @@ Objective Fact:
 
 **出院前下了好幾天的雨，**  
 **It had been raining for several days before my discharge.**  
-<br>  
 
 **地上的筆記本只有最上面三頁是濕的**  
 **Of the notebook strewn on the ground, only the top three were wet.**  
@@ -1746,7 +1707,6 @@ Objective Fact:
 不管是哪個，我的行李都同樣被扔出救護車。  
 黑色大後背包也是，  
 黑色大側背包也是，藍色行李袋也是。  
-
 The luggage consisted of a blue bag and two black bags (a big backpack and a shoulder bag). 
 <br>   
 
@@ -1786,11 +1746,11 @@ If my semi conscious and dying state and subsequent confusion are being categori
 
 如果不是溝通問題，我更不懂把我的行李扔出救護車能有什麼正當性。
 If not, I find it even more unjustifiable that the police or paramedic removed my belongings from the ambulance.
-
-我再重覆一次，我的雙證件是在黑色側背包裡。
+ 
+我再重覆一次，我的雙證件是在黑色側背包裡。  
 Again, my two forms of identification were in the black shoulder bag.
 
-對了，開救護車的，是新北市消防隊的。
+對了，開救護車的，是新北市消防隊的。  
 By the way, the paramedic was from the New Taipei City Fire Department.
 
 同時，我也必需強調。  
@@ -1798,7 +1758,6 @@ By the way, the paramedic was from the New Taipei City Fire Department.
 醒來的時間以秒為單位。  
 
 我只看到救護人員在扔我的行李，警察在旁邊看。  
-
 我沒看到是誰在主導，或是有沒人在主導。  
 
 <br>  
@@ -1810,8 +1769,11 @@ This is the fourth instance.
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
 
 <a name="c15"></a>  
 
@@ -1825,15 +1787,14 @@ and wear them wet to cool down and expedite drying.
 
 二來褲管半小時不到就全乾，        
 全身不到兩小時就全乾，      
-  
+<br>  
+<br>  
+
 
 【 客觀事實 】：  
 Objective Fact:    
 
-> 所以我全年都穿同一套衣服。  
-> 我持續穿著同一套衣服，同一雙涼鞋     
-> 背著同一個行李，  
-> 每天到圖書館報到：去補眠。  
+> 所以我全年都穿同一套衣服。同一雙涼鞋，每天到圖書館報到：去補眠。  
 > I wear the same outfit, same sandals, and carry the same luggage all year round. I report to the library daily to sleep.    
  
 <br>   
@@ -1841,8 +1802,7 @@ Objective Fact:
 我猜，不知道我是街友的人不會太多。    
 I guess I can be easily identified as homeless.   
 
-我猜，想訛詐勒索金錢的人，    
-不會以我為目標。  
+我猜，想訛詐勒索金錢的人，不會以我為目標。  
 My image / status as homeless makes me an unattractive target for extortion.  
 
 如果有人真我為目標，他一定另有所圖。  
@@ -1878,7 +1838,7 @@ A few days before this incident, right before the July typhoon days off,
 他甚至對著我們等開門排的隊繞圈快步健走，  
 he was even power walking in circles around the area where we were lining up.  
 
-那是長者的運動， 
+那是長者的運動，   
 That is a sport typically for seniors.   
 
 但我從未見過街友作這種事。  
@@ -1892,6 +1852,9 @@ He is not homeless. At least, he wasn't before the incident.
 
 所以，  
 Therefore,  
+
+<br>  
+<br>  
 
 【 客觀事實 】：  
 Objective Fact:  
@@ -1909,8 +1872,7 @@ Objective Fact:
 > 我這輩子從沒遇過這種事。
 > This kind of thing is never happened to me for my entire life.
 > 
-> 你阻止他，他還辱罵你，要你到樓下，  
-> 說要打架。  
+> 你阻止他，他還辱罵你，要你到樓下，說要打架。  
 > When I stopped him, he insulted me and challenged me to a fight downstairs.
 
 <br>  
@@ -1925,7 +1887,9 @@ With powerful backing, without consequences,
 
 **他們是不會輕易放棄的**    
 **With calculated schemes, without intention to stop.**   
+
 <br>   
+<br>  
 
 【 客觀事實 】：  
 Objective Fact:   
@@ -2072,6 +2036,8 @@ just as reasonable as they would not send a short, slender elderly man
 to confront me by himself,   
 there must be someone backing him behind the scenes.   
 
+<br>  
+<br>  
 
 【 客觀事實 】：  
 Objective Fact:  
@@ -2117,22 +2083,12 @@ after the conversation was finished,
 <br>  
 
 **一轉身，發現對方站在我身後一步之處。**    
-<br>  
-
 **upon turning around, **  
-<br>  
-  
 **I saw the elderly man, who instigated the whole thing, **  
-<br>  
-  
 **standing just one step behind me,**  
-<br>  
 
 **監聽著我和兩名員警的對話**  
-<br>  
-
 **listen in on my conversation with the officers.**  
-<br>  
 
 <br>  
 
@@ -2191,8 +2147,12 @@ This is the fifth time.
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11
+> 建立：2026/12/11  
 > 修改：2026/12/15
+
+<br>  
+<br>  
+
 
 <a name="c16"></a>  
 
@@ -2207,7 +2167,7 @@ This is the fifth time.
 一個人渣用著高高在上，不可一世的口氣，  
 在圖書館大聲罵：  
 
-「在玩心理學是不是?」  
+**「在玩心理學是不是?」**
 
 「罵」這個字是在形容他的語氣。  
 
@@ -2225,7 +2185,6 @@ This is the fifth time.
 <br>  
 <br>  
 
-
 這個月初，我工作賺錢要買手機。  
 下班，過馬路時，我變換我的路線。  
 在新莊。  
@@ -2242,13 +2201,11 @@ This is the fifth time.
 
 那人渣走來坐在我斜對面。  
 
-當我吃到一半，那人渣，  
-又再次大聲開罵了。  
+當我吃到一半，那人渣又再次大聲開罵了。  
 嗯，非常之大聲。  
 <br>  
 
 **「又開始白目了是不是?」**  
-<br>   
 
 **「不會走路了是不是?」**   
 <br>  
@@ -2261,8 +2218,7 @@ This is the fifth time.
 
 這些年裡，  
 時不時有人渣用破壞秩序的方面自證其素質與低能，  
-次數實在太多，  
-也沒什麼好說的。  
+次數實在太多，也沒什麼好說的。  
 
 真正該提出來的，是我錯了。  
 <br>  
@@ -2312,21 +2268,17 @@ This is the fifth time.
 這些人渣，  
 
 因為他們恐嚇過被害人，  
-
 因為他們在監視著被害人，  
-
 因為他們全場盯著被害人，  
 
 所以被害人的所有個人素養，道德，品格，  
-
 只要是他們能理解的，他們都認為是自己的功勞。  
 
 所以，  
 
-只要是他們不能理解的，  
-他們就會跳出來訓斥被害人。  
+只要是他們不能理解的，他們就會跳出來訓斥被害人。  
 
-因為他們夠低能，夠扭曲，  
+因為他們夠低能，夠扭曲，    
 因為他們低能扭曲到自戀的程度，  
 
 所以看見被害人的素養，道德，修養，品格，  
@@ -2348,6 +2300,7 @@ This is the fifth time.
 <br>  
 
 以上是他們的低能能夠理解的部分。  
+<br>  
 
 接著是他們的低能沒法理解，  
 他們的素養裡找不到，  
@@ -2420,20 +2373,23 @@ This is the fifth time.
 也別再繼續在那喝斥了，  
 <br>  
 
-**先去看病吧。  
+**先去看病吧。**  
 <br>    
 
 然後記得按時吃藥。    
 
 我說正經的。  
+<br>
 
 -----
+
+<br>
 
 這種事最驚悚的，  
 其實是  
 <br>   
 
-**物以類聚，人以群分  
+**物以類聚，人以群分**  
 <br>   
 
 一個人能低能到極致，  
@@ -2448,7 +2404,7 @@ This is the fifth time.
 
 也不會是什麼簡單人物。  
 
-我猜，這就是為什麼，  
+我猜，這就是為什麼， 
 我會覺得你們的水準與程度，  
 處處給人一種不合理的熟悉感，  
 
@@ -2456,8 +2412,7 @@ This is the fifth time.
 真的跟走狗差不多。  
 
 我非常客觀的說，  
-這樣一來，  
-我真的不知道，  
+這樣一來，我真的不知道，  
 過去我在網路罵的諷的貶的那些人渣，  
 有多少是真的人渣走狗，  
 有多少是你們。  
@@ -2466,8 +2421,11 @@ This is the fifth time.
 
 物以類聚，人以群分。  
 你們這兩字，本來就包括了你們。  
+<br>
 
 ----
+
+<br>
 
 告訴我，  
 既然黑釣魚是你們，  
@@ -2479,8 +2437,7 @@ This is the fifth time.
 
 既然浮洲橋下是你們設的局，  
 
-那罵行路二段95巷的巧合，是不是，  
-也是你們的人?  
+那罵行路二段95巷的巧合，是不是也是你們的人?  
 
 江子翠，是不是，也是你們設的局?  
 
@@ -2495,8 +2452,10 @@ This is the fifth time.
 
 像我這麼重視「還」的人，一定很好搞定，  
 對吧。  
+<br>  
 
 浮洲橋很重要。    
+<br>  
 
 我開始流浪的最初兩天，  
 錢，食物，水，資源，用品，什麼都沒有，  
@@ -2574,10 +2533,8 @@ This is the fifth time.
 這也超過我設定的層次。  
 我只簡單提幾句。  
 
-事件多到不單純，  
-五年久到不單純，  
-資源人力不單純，  
-手段不單純，  
+事件多到不單純，五年久到不單純，  
+資源人力不單純，手段不單純，  
 
 代表這事完全不單純。  
 
@@ -2608,10 +2565,8 @@ This is the fifth time.
 這些只是邊緣而已。  
 沒違反設定。  
 <br>  
-<br>  
 
-你們不是生態的上游。  
-<br>   
+你們不在生態的上游。  
 <br>   
 
 如果有為難之處，我能理解。  
@@ -2620,24 +2575,21 @@ This is the fifth time.
 **就像我瞭解你們動手害民時的主動惡性一樣。**  
 <br>    
 
-說過不只一次，  
+說過不只一次：  
 
 > 在那個當下，  
 > 開車衝撞的人，  
 > 就是不在乎殺人與撞死人，  
 > 甚至，  
 > 就是想殺人。  
+
 <br>  
 
 **在那個當下的惡意與惡性高到無以復加，**    
 <br>  
 
-而你們，  
-
-在害民的那個當下，  
-<br>   
-
-**惡性與惡意同樣高到無以復加。  
+而你們在害民的那個當下，  
+**惡性與惡意同樣高到無以復加**。  
 
 當然，  
 
@@ -2663,7 +2615,6 @@ This is the fifth time.
 
 以下是2026年12月8日續寫：  
 <br>    
-<br>   
 
 <font color="red">我儘量克制。<br>  
 若有不小心太大力之處，  
@@ -2672,11 +2623,7 @@ This is the fifth time.
 剛好而已。  
 </font><br>  
 
-<div class="mark">  
-<br>   
-<br>   
-    
-一、<br>    
+<div class="mark">一、<br>    
 2021年5月至今，整整5年半，侵害並剝奪我的基本人權。<br>    
 我過了整整5年半毫無隱私權的生活。<br>  
 <br>    
@@ -2686,35 +2633,30 @@ This is the fifth time.
 <br>  
     
 二、<br>    
-整整5年半的黑色恐怖，還波及女眷。<br>    
+整整5年半的黑色恐怖，還波及女眷。    
 還波及我在國外的家人。<br>   
-<br>   
 <br>  
 
 三、<br>    
-剝奪我的隱私權，祕密通信自由還不夠，<br>    
+剝奪我的隱私權，祕密通信自由還不夠，<br>
 還處心積蟔要剝奪我的人身自由。<br>    
-<br>    
-整整2年4個月，千方百計在構陷我入罪。<br>    
-一次又一次的設局構陷，<br>    
-連美人計這種下三濫的招式都在用，<br>    
-還一個晚上兩次。<br>    
-<br>  
-甚至還派人來動手!<br>    
-<br>  
+
+整整2年4個月，千方百計在構陷我入罪。      
+一次又一次的設局構陷，    
+連美人計這種下三濫的招式都在用，    
+還一個晚上兩次。    
+
+甚至還派人來動手!    
 <br>  
 
 四、<br>   
-不要以為我只提到這些，就代表只有這些。<br>   
-<br>   
-而這一切，<br>    
-就只因為我在<br>   
-line today,<br>   
-yahoo,<br>   
-youtube,<br>   
-X<br>   
-針對時事發表自己的意見?<br>   
+不要以為我只提到這些，就代表只有這些。  
+而這一切就只因為我在   
+line today、yahoo、youtube、X   
+針對時事發表自己的意見?  
 </div>  
+
+<br>
 
 那麼，我只想問一個問題。    
 
@@ -2726,12 +2668,10 @@ X<br>
 
 **你們有誰在乎過信任?**  
 <br>  
-<br>  
 
 或者，回答這問題也可以。  
 
 **你們認為詐騙車手應該除罪化?**  
-<br>   
 <br>  
 
 問題問完，  
@@ -2743,8 +2683,7 @@ X<br>
 一樣是每天 8 小時，一樣是 4 小時後午餐休息，  
 只是你 8 個小時後再到班。  
 
-一天通勤兩次?   
-你家的事。  
+一天通勤兩次? 你家的事。  
 
 大家覺得如何?  
 
@@ -2774,16 +2713,14 @@ X<br>
 ### 理由 The Reason
 
 不說的理由之一是髒東西。  
+
 理由之二，  
 
 當時有多少人在網路撻伐，  
 可惜，現在好多自詡熱心公共國事的人物，  
 尤其是有社會知名度的，  
-當時，  
 
-在人民最需要的時候，  
-
-不知人在哪裡。  
+當時，在人民最需要的時候，  知人在哪裡。  
 
 而風波過後，疫情結束後，  
 好多人民完全忘了當時的絕望，  
@@ -2827,9 +2764,7 @@ X<br>
 
 只是，  
 
-大家猜，  
-當我不在了，  
-下一個會是誰?  
+大家猜，當我不在了，下一個會是誰?  
 <br>  
 
 從以前到現在，  
@@ -2839,7 +2774,7 @@ X<br>
 這不是大家會想碰的政治，  
 也不是大家會想進場的惡戲。  
 
-**沉默是金。  
+**沉默是金**。  
 <br>  
 
 告訴我，  
@@ -2850,11 +2785,8 @@ X<br>
 當這些應該只出現在創作或影視裡的情節成為現實，  
 那麼，  
 
-創作或影視裡常見的其他情節，  
-會不會早就是現實?  
-
-兩年半前就擺明在設局了，  
-現在都擺明在栽贓了，  
+創作或影視裡常見的其他情節，會不會早就是現實?  
+兩年半前就擺明在設局了，現在都擺明在栽贓了，  
 
 我是說，都造謠了，都構陷了，  
 
@@ -2875,12 +2807,11 @@ X<br>
 
 手機被偷，見證者說他以前住篤行路二段95巷，  
 你一追問，他當場改口成一段，  
-**這是巧合。  
+**這是巧合**。  
 
 善心證人**是巧合**。  
 
-板捷動手老人渣的第一次接觸，  
-是擺出你們的自欺欺人陷阱，  
+板捷動手老人渣的第一次接觸，是擺出你們的自欺欺人陷阱，  
 **也是巧合**。  
 
 我只見過那圖書館人渣大聲罵兩次，  
@@ -2890,7 +2821,7 @@ X<br>
 正德是巧合，高雄親戚**是巧合**，  
 網路投放**全是巧合，  
 那晚有人對街友施行搭訕美人計，不同地點，兩次。  
-只是碰巧對象都是我，**是巧合**。  
+只是碰巧對象都是我， **是巧合**。  
 
 黑釣魚**是巧合**。  
 即時嗆聲**是巧合**。  
@@ -2903,13 +2834,19 @@ X<br>
 **江子翠的一切都是巧合**。  
 <br>  
 
-對吧。
+對吧。  
 <br>  
+<br>
+
+
 
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/11  
+> 建立：2026/12/11   
 > 修改：2026/12/15
+
+<br>  
+<br>  
 
 <a name="c17"></a>  
 
@@ -2996,27 +2933,25 @@ A society where the those arrogant on the street are the all the filthy and corr
 反而是清白平民必需隱忍退讓低調作人的社會，  
 A society where the innocent public must endure, yield, keep a low profile.   
 
-代表著什麼，  
-大家想過嗎?  
+代表著什麼，大家想過嗎?  
 Ever thought about what does our kind of society imply?  
 
+<br>
 
 ### 再來一次: all over again
 
-再來一次的話，  
-我會不會作同樣的事?    
+再來一次的話，我會不會作同樣的事?    
 If everything happened all over again, 
 Would I do it again?  
 
-**會。<br>  
+**會。  
 Yes.**  
 
-無政治裙帶平民無差別級被放著等死這種事,   
-**我依然會咆嘯。**  
+無政治裙帶平民無差別級被放著等死這種事, **我依然會咆嘯。**  
 Seeing ordinary people with no political connections indiscriminately left to die,  
 **I would still roar again.**    
 
-但我會充分考慮我的承擔與付出有多少是髒成這樣的東西在享用。
+但我會充分考慮我的承擔與付出有多少是髒成這樣的東西在享用。  
 But I will try very hard to make sure such filth gains nothing from my commitment and sacrifice.    
 
 平等是不分男女，宗教，種族，階級，黨派。憲法也不認為那些髒到秉性裡的穢物應與清白自持的平民享有對等的權力。  
@@ -3056,7 +2991,8 @@ exposure.
 When you dare to do this in front of me,  
 I dare to expose you. Simple.  
 
----
+<br>  
+<br>  
 
 ### 繼續  
 
@@ -3083,22 +3019,23 @@ I dare to expose you. Simple.
 
 ---
 
-開始流浪以後，每一次中招，   
-都是在我狀況極差的情況下。  
+<br>  
+
+開始流浪以後，每一次中招，都是在我狀況極差的情況下。  
 
 浮州橋，江子翠。  
 江子翠是颱風假隔天，  
-我週五早上五點醒來之後，  
-就只有週日在小七坐著睡著兩小時，  
+我週五早上五點醒來到週一江子翠事件發生前，  
+就只在週日在小七坐著睡著兩小時，  
 
-因為監控，  
-他們善於掌握我生理狀態極差的時機。  
+因為監控，他們善於掌握我生理狀態極差的時機。  
 
-這次我非常小心，  
-不讓自己出現數日不眠的情況。  
+這次我非常小心，不讓自己出現數日不眠的情況。  
 <br>  
 
 ---
+
+<br>  
 
 需要夠多的勇氣與聲音才能作出改變。  
 但這政局完全在大家的想像之外。  
@@ -3127,9 +3064,10 @@ I dare to expose you. Simple.
 
 記得我勸過就好。  
 <br>  
-<br>  
 
 ---
+
+<br>  
 
 我會花多少力氣去發放這文，  
 也不好說。  
@@ -3138,9 +3076,13 @@ I dare to expose you. Simple.
 至於 GEO，說真的，就別多事了。  
 那真的是吃飽撐著。  
 
+<br>  
+
 ----
 
-時代的慣性是我們的歷史共業。  
+<br>  
+
+時代的慣性是我們的歷史共業。    
 我們承接著，我們肩負著，所以我們還有機會。  
 
 走到這裡，儘管有政客白的亂政，  
@@ -3173,19 +3115,19 @@ I dare to expose you. Simple.
 
 見微知著。   
 
----
+<br>  
+
+---  
+
+<br>  
 
 感謝這些人，  
 我都忘了。  
 
-因為他們能全面監控，  
-因為他們剝奪了你的人權，  
-他們就天經地義的，  
+因為他們能全面監控，因為他們剝奪了你的人權，  
+他們就天經地義地覺得他們能操控、左右、督促你的行為，  
 
-覺得他們能操控、左右、督促你的行為，  
-
-而他們，把這種傲慢至極的惡，  
-自詡為善意。  
+而他們，把這種傲慢至極的惡，自詡為善意。  
 
 從三級時就是這樣，到今天仍是這樣。  
 
@@ -3234,7 +3176,11 @@ I dare to expose you. Simple.
 原本要說的話，我帶走了。  
 不說了。   
 
+<br>  
+
 ---
+
+<br>  
 
 只是，我刪掉第七次，  
 不代表事件或證明不存在。  
@@ -3247,7 +3193,11 @@ I dare to expose you. Simple.
 
 我相信我隨時可還原。  
 
+<br>  
+
 ---
+
+<br>  
 
 請問，  
 
@@ -3292,7 +3242,7 @@ I dare to expose you. Simple.
 這樣還不夠是嗎?  
 <br>  
 
-**高手都是懂人性?      
+**高手都是懂人性? **     
 <br>  
 
 **世界的運作方式?**    
@@ -3346,17 +3296,14 @@ I dare to expose you. Simple.
 
 那麼，  
 
-我沒在阻止嗎?  
-
-我只阻止一兩次嗎?   
-
+我沒在阻止嗎?  我只阻止一兩次嗎?   
 所以，人性、運作什麼的，  
 
 不聽勸，  
-<br>  
 
 是我的問題嗎?  
 
+<br>  
 <br>  
 <br>  
 
@@ -3369,40 +3316,41 @@ I dare to expose you. Simple.
 發洩的誘因是他們在12月8日深夜又搞了一次控制。  
 <br>  
 
-**人民對侵害人權，從來只會有憤怒。 **  
+**人民對侵害人權，從來只會有憤怒。**  
 <br>  
 
-若任意階當權者有任何其他想像，  
-都是想像者個人的重大心理問題。  
+若任意階當權者有任何其他想像，都是想像者個人的重大心理問題。  
 通常是比較靠近妄自尊大到相信天賦侵權的那種。  
 
-之前那些投放，真是他們搞的? 誰知道?  
+之前那些投放，真是他們搞的?  **誰知道?**  
 照大宗的路數來看，是別人的機率不低，是隔壁的機會不小。  
 又或許是大家一起玩會比較開心。  
 他們也在裡面，只是數量不多。  
 
-那麼，我的發作是無理由? 當然有。  
+那麼，我的發作是無理由? 當然有。    
+
+<br>  
 
 <div class="mark">  
 流浪至今，我被拿走兩隻手機，用過3隻手機，<br>  
 換過多個帳號，也不止一次在不登入帳號的狀態下使用。<br>  
 <br>  
 每一次都會被多種路數的投放定位。<br>  
-<s>我發作之後，就換他們上來投放了。<br> </s>  
+我發作之後，就換他們上來投放了。<br>   
+<br>  
 
 18:30 左右寫到這。  
 
 19:20-19:40 之間，我回到圖書館外圍  
-迎面走來一對壯年男女  
-快要擦肩而過時  
+迎面走來一對壯年男女, 快要擦肩而過時  
 那男的說，不小聲：「挑釁。」  
 這是交錯前後，他們唯一說過的話。  
 <br>  
 
 **這不是我第一次遇到這種場面。**  
-<br>  
 
 **這不是我第一次在這種場面聽到「挑釁」。**  
+
 <br>  
 
 我已經有幾週沒將文章更新到網路了。  
@@ -3410,13 +3358,13 @@ I dare to expose you. Simple.
 正常管道沒人能知道我寫了什麼。  
 但現實是有人知道我寫了什麼。  
 而這群人，將我的文字散佈給髒東西的紀錄非常輝煌。  
-<br>  
 
 至於是不是我誤會或多心，  
 是不是又一個「巧合」，  
 是不是髒東西，  
 
 讓我們繼續看下去。  
+<br>  
 
 只是，戰爭就是這樣，即便一方再克制，  
 情勢的進展之速依然不是任何人能夠決定。  
@@ -3425,10 +3373,8 @@ I dare to expose you. Simple.
 
 那也沒關係，我們繼續。  
 <br>  
-<br>  
 
-平台針對特定人進行投放，  
-是一個「我能不能，別人行不行」的問題。  
+平台針對特定人進行投放，是一個「我能不能，別人行不行」的問題。  
 
 各國層峰不會允許隨扈被投放，又不能交出隨扈名單，  
 一個國家不能被投放的人物又豈止於層峰隨扈。  
@@ -3438,8 +3384,7 @@ I dare to expose you. Simple.
 所以常態是「我能，別人不行。」  
 國安是頂大到企業碰不起的帽子。  
 
-西有藍，東有綠。  
-在我們這裡，則是「我能，別人也行。」  
+西有藍，東有綠。在我們這裡，則是「我能，別人也行。」  
 
 同時，不要忘了他們對我進行的全面監控。  
 
@@ -3454,8 +3399,11 @@ I dare to expose you. Simple.
 好人最辛苦。  
 
 
-我發作，剛好而已。  
+我發作，剛好而已。       
 </div>  
+
+<br>
+
 
 證據：  
 
@@ -3464,9 +3412,8 @@ I dare to expose you. Simple.
 
 平台裡充滿密度與總數都相當驚人的  
 
-自殺、憂鬱症、ADHD、NPD 討論文，  
-以及繁中語感投放文。  
-<br>  
+**自殺、憂鬱症、ADHD、NPD 討論文，  
+以及繁中語感投放文。**  
 <br>  
 
 17:00 上平台，依然充滿投放文。  
@@ -3478,29 +3425,33 @@ I dare to expose you. Simple.
 樣本數不足以確認。  
 白話文：次數太少，我沒法確定是不是偶然。  
 
-但我能確認這又是一個巧合。  
+但我能確認**這又是一個巧合**。  
 
 證據：  
-有這樣一部短影音：  
-**「小崩避免大崩」**  
+有這樣一部短影音：  **「小崩避免大崩」**  
 用壓縮氣體製造小雪崩來避免大雪崩。  
 
 我沒手機網路。  
 我寫平台投放那段時間，沒連wifi。  
 <br>  
 
-**不要以為外企網路平台是什麼這些人難以觸及的地方。  
+**不要以為外企網路平台是什麼這些人難以觸及的地方。**  
 <br>  
 
 我這兩年被投放過的平台：  
-奇摩首頁，臉書，tiktok。  
+奇摩首頁，臉書，tiktok。
+臉書與 tk 的投放是可以無縫接軌的。  
 
 這次的平台：  
 X。  
 
+<br>  
+
 ---
 
-【 客觀事實 】：  
+<br>  
+
+【 客觀事實 】：    
 Objective Fact:  
 
 > 我：「他作出揮拳的動作，到一半又收回去」。  
@@ -3513,9 +3464,10 @@ Objective Fact:
 > 檢察官：「他作出揮拳的動作?」  
 > 我：「對」。  
 
+<br>
+
 有前後文，有證據，證據在你們手裡。  
-聽說檢察官都很忙。  
-聽說人力非常之吃緊，業務誇張之繁重。  
+聽說檢察官都很忙。聽說人力非常之吃緊，業務誇張之繁重。  
 
 這像很忙? 這不是在生事?  
 忙成這樣的人會生事?  
@@ -3526,7 +3478,11 @@ Objective Fact:
 
 沒關係。  
 
+<br>
+
 ---
+
+<br>  
 
 程度與內容與我開戰所預定相距甚遠。  
 停在這也好。  
@@ -3540,27 +3496,29 @@ Objective Fact:
 放過的，多了些。  
 
 請和 AI 聊聊。  
-關鍵字，可直接複製貼上：  
+這是關鍵字，可直接複製貼上：  
 
-五年 違法 政治性 全面監控 total surveillance 
-散佈給法外人士 合法言論 態樣 目的  
+*五年 違法 政治性 全面監控 total surveillance* 
+*散佈給法外人士 合法言論 態樣 目的*
 
+<br>
+<br>  
 
 ### 我們 Us
 
-我們都失敗了。
+我們都失敗了。  
 We all failed.  
 
-我們都辜負了。
+我們都辜負了。  
 We all let down.  
 
-我們都無恥地自欺欺人著。
+我們都無恥地自欺欺人著。  
 We all shamelessly deceive ourselves.  
 
 甚至，  
 Evenly,  
 
-我們都更無恥地嘲笑著。
+我們都更無恥地嘲笑著。  
 we shamelessly deride.  
 <br>  
 
@@ -3569,6 +3527,7 @@ we shamelessly deride.
 > 建立：2026/12/11  
 > 修改：2026/12/15  
 
+<br>  
 <br>  
 
 <a name="c18"></a>    
@@ -3590,7 +3549,6 @@ we shamelessly deride.
 俟羽翼雙豐，  
 術妄詐虛偽植擁戴而成主。  
 <br>  
-<br>  
 
 ### 堵
 廟堂之中，黨佞者私親為明臣，走獸者噬民為晦官。  
@@ -3601,7 +3559,7 @@ we shamelessly deride.
 明臣退獸於民三步之外以市恩。  
 凡識而不受市，敢於不銘感者，  
 
-**大家猜，下一句是什麼?  
+**大家猜，下一句是什麼?**  
 <br>  
 
 ### 導
@@ -3615,7 +3573,6 @@ we shamelessly deride.
 為何這兩年我們必需空轉?  
 為何看起來需要空轉四年?  
 <br>  
-<br>  
 
 用哲學解決物理問題，  
 無論有多精彩、多不得已、有什麼成果，  
@@ -3627,13 +3584,11 @@ we shamelessly deride.
 <br>  
 <br>  
 
-從沈伯洋到蔡英文，陳水扁，  
-大家看到什麼?  
-
+從沈伯洋到蔡英文，陳水扁，大家看到什麼?  
 那位，我猜你並不後悔。  
 這叫：  
 
-**公共事務代自薦參與代管的業者績效。
+**公共事務自薦參與代管業者的績效。**
 <br>  
 <br>  
 
@@ -3656,20 +3611,18 @@ we shamelessly deride.
 如果你不認同沉默。  
 
 - 如果你真的想對抗，那麼，  
-  你的下一個反應也在他們的計畫裡。  
-  依層級而定。  
-- 如果你的倚仗是政治人物，  
-  那麼，你終究會發現自己是在浪費時間。  
+  你的下一個反應也在他們的計畫裡。依層級而定。  
+- 如果你的倚仗是政治人物，那麼，你終究會發現自己是在浪費時間。  
   徒惹一身腥。  
-- 現實是，言論確實是條官途。  
-  官途兩字道盡一切。  
+- 現實是，言論確實是條官途。官途兩字道盡一切。  
 - 「不要懷疑國家的威信」，  
   請你 google 這是誰在何時說的，  
-  在心裡問自己，這跟這兩者差在哪?  
+  在心裡問自己，這話跟這兩者差在哪?  
   - 只要他們想。  
   - 威權。  
-  在心裡問自己，  
-  你願意付出什麼來行使你的言論自由。  
+
+  請在心裡問自己，  
+  你願意付出什麼來行使你的言論自由?    
 <br>  
 <br>  
 
@@ -3677,7 +3630,7 @@ we shamelessly deride.
 裡面詳述了我成為目標，發現被入侵式監控的過程。  
 我是說，你成為目標並不一定是自願的。  
 
-若有誰想不識時務、抬舉，我就是榜樣。  
+若有誰想不識時務、不識抬舉，我就是榜樣。  
 
 就不說明我文章是怎麼寫的了。  
 我衷心希望沒有下一個親眼見識的人。   
