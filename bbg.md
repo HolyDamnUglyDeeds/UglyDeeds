@@ -14,27 +14,20 @@ Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
 <br>
 
 <a id="idx"></a>
-#### [00.三部曲](#c00)
-#### [01.恩惠](#c01)
-#### [02.過去：車禍](#c02)
-#### [03.過去：疫情](#c03)
-#### [04.過去：監控](#c04)
-#### [05.過去：恐嚇](#c05)
-#### [06.過去：自保](#c06)
-#### [07.流浪：構陷](#c07)
-#### [08.流浪：更正式的栽贓](#c08)
-#### [09.流浪：高雄](#c09)
-#### [10.流浪：北榮](#c10)
-#### [11.流浪：惡性](#c11)
-#### [12.流浪：板車](#c12)
-#### [13.流浪：板捷](#c13)
-#### [14.流浪：第四次](#c14)
-#### [15.流浪：文化中心](#c15)
-#### [16.流浪：人渣走狗](#c16)
-#### [17.繼續](#c17)
-#### [18.城](#c18)
+<font size="4">
+<a href="#c00">00.三部曲</a><br>  
+<a href="#c01">01.恩惠</a><br>  
+<a href="#c02">02.過去：車禍</a>&emsp;&emsp;<a href="#c03">03.過去：疫情</a>&emsp;&emsp;<a href="#c04">04.過去：監控</a><br>
+<a href="#c05">05.過去：恐嚇</a>&emsp;&emsp;<a href="#c06">06.過去：自保</a>&emsp;&emsp;<a href="#c07">  
 
-<br>  
+07.流浪：構陷</a>&emsp;&emsp;&emsp;<a href="#c08">08.流浪：更正式的栽贓</a>&emsp;&emsp;<a href="#c09">09.流浪：高雄</a><br>
+<a href="#c10">10.流浪：北榮</a>&emsp;&emsp;&emsp;<a href="#c11">11.流浪：惡性</a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<a href="#c12">12.流浪：板車</a><br>
+<a href="#c13">13.流浪：板捷</a>&emsp;&emsp;&emsp;<a href="#c14">14.流浪：第四次</a>&emsp;&emsp;&emsp;<a href="#c15">15.流浪：文化中心</a><br>
+<a href="#c16">16.流浪：人渣走狗</a><br>  
+<a href="#c17">17.繼續</a><br>  
+<a href="#c18">18.城</a><br>
+</font>  
+<br>
 
 #### [X-1](https://x.com/Holydamn20)
 #### [X-2](https://x.com/UglyDeeds)
@@ -369,10 +362,12 @@ It is all the same.
 
 只要他們想  
 As long as they desire it,   
-
-<span class="gw">"Want her in the trade?"<br>
-&emsp;&emsp;想下海?&emsp;&emsp;</span>  
-<br>
+<br>  
+<br>  
+&emsp;&emsp;&emsp;**想下海?**  
+**"Want her in the trade?"**
+<br>  
+<br>  
 
 **Everything is permitted.**
 <br>  
