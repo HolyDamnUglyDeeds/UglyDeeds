@@ -34,7 +34,7 @@ Parts 1 and 2 are on Substack; Part 3 will be posted on Bearblog, Astro, HackMD.
 #### [X-3](https://x.com/HolyD_UglyDeeds)
 #### [第一部](https://substack.com/@uglydeeds)
 #### [第二部](https://substack.com/@holydamn)
-#### <font color="#f35">第三部：</font> &emsp; [Bear Blog](https://uglydeeds.bearblog.dev/) &emsp; [HackMD]()  
+#### <font color="#f35">第三部：</font> &emsp; [Bear Blog](https://uglydeeds.bearblog.dev/) &emsp; [HackMD](https://hackmd.io/@holydamn/SyQqg_Ce7l)  
 
 <br>  
 <br>  
