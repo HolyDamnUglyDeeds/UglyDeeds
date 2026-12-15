@@ -18,6 +18,7 @@ My time is insufficient; publish first, then handle formatting issues.
 > 建立：2026/12/11  
 > 修改：2026/12/15  
 
+<a id="idx"></a>
 #### [00.三部曲](#c00)
 #### [01.恩惠](#c01)
 #### [02.過去：車禍](#c02)
@@ -36,8 +37,8 @@ My time is insufficient; publish first, then handle formatting issues.
 #### [15.流浪：文化中心](#c15)
 #### [16.流浪：人渣走狗](#c16)
 #### [17.繼續](#c17)
-#### [18.](#c18)
-<a name="cidx"></a>
+#### [18.城](#c18)
+
 <br>  
 
 #### [X-1](https://x.com/Holydamn20)
@@ -75,7 +76,7 @@ Please provide four different versions for me to choose from:
 
 ---
 
-<a name="c00"></a>  
+<a id="c00"></a>  
 
 # 三部曲 Episode III
 
@@ -202,7 +203,7 @@ Linux Debian Live CD/DVD/USB 無用，
 <br>  
 <br>  
 
-<a name="c01"></a>   
+<a id="c01"></a>   
 
 ## 恩惠  Favor
 <br>  
@@ -274,7 +275,7 @@ To witness the highest degree of arrogance among Taiwanese civil servants, one m
 
 ## 過去  The Past
 
-<a name="c02"></a>  
+<a id="c02"></a>  
 
 ### 車禍  The Scooter Accident
 
@@ -340,7 +341,7 @@ and the "leading statement"?
 <br>  
 <br>  
 
-<a name="c03"></a>   
+<a id="c03"></a>   
 
 ### 一切的開始：疫情  The beginning of everything: COVID-19 Pandemic
 
@@ -374,24 +375,8 @@ It is all the same.
 只要他們想  
 As long as they desire it,   
 
-<span style="text-shadow:
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -0.3rem -0.5rem 2rem #800,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00,
-        -1rem 1.2rem 5rem #f00;
-    color: rgb(255, 00, 00);
-    font-weight:1000;">&emsp;&emsp;想下海?&emsp;&emsp;<br>
-"Want her in the trade?"</span>  
+<span class="gw">"Want her in the trade?"<br>
+&emsp;&emsp;想下海?&emsp;&emsp;</span>  
 <br>
 
 **Everything is permitted.**
@@ -406,7 +391,7 @@ As long as they desire it,
 <br>  
 <br>  
 
-<a name="c04"></a>  
+<a id="c04"></a>  
 
 ### 監控  Digital Panopticon / Targeted total surveillance
 <br>
@@ -528,7 +513,7 @@ But I know,
 <br>  
 <br>  
 
-<a name="c05"></a>  
+<a id="c05"></a>  
 
 ### 恐嚇  intimidation
 <br>  
@@ -606,7 +591,7 @@ what are you supposed to do?
 <br>  
 <br>  
 
-<a name="c06"></a>  
+<a id="c06"></a>  
 
 ### 自保  Thwart
 <br>
@@ -663,7 +648,7 @@ What's your last ditch?
 ## 流浪  Drift
 <br>  
 
-<a name="c07"></a>  
+<a id="c07"></a>  
 
 ### 構陷  
 <p class="eh3">The Setup</p>
@@ -787,7 +772,7 @@ As long as staying in Banqiao, there will always be next planting the blame, fra
 <br>  
 <br>  
 
-<a name="c08"></a>  
+<a id="c08"></a>  
 
 ### 更正式的栽贓  Institutionalized Defamation
 <br>  
@@ -983,7 +968,7 @@ in this country,
 <br>  
 <br>  
 
-<a name="c09"></a>  
+<a id="c09"></a>  
 
 ### 高雄 Kaohsiung
 <br>  
@@ -1029,7 +1014,7 @@ The general public can't imagine how rare this kind of restraint is.
 <br>  
 <br>  
 
-<a name="c10"></a>  
+<a id="c10"></a>  
 
 ### 北榮  Taipei Veterans General Hospital
 <br>  
@@ -1150,7 +1135,7 @@ But consequences are indeed absent.**
 <br>  
 <br>  
 
-<a name="c11"></a>  
+<a id="c11"></a>  
 
 ### 惡性  Malicious Nature  
 
@@ -1443,7 +1428,7 @@ Objective Fact Four:
 <br>
 <br>
 
-<a name="c12"></a>  
+<a id="c12"></a>  
 
 ### 板車 Banqiao Station
 <br>  
@@ -1506,7 +1491,7 @@ active group performing acts divorced from reality with confidence will sear a p
 <br>  
 
 
-<a name="c13"></a>  
+<a id="c13"></a>  
 
 ### 板捷 Banqiao MRT Station
 <br>  
@@ -1617,7 +1602,7 @@ Please consider I do mention the current political climate.
 <br>  
 
 
-<a name="c14"></a>  
+<a id="c14"></a>  
 
 ### 第四次 the Fourth Instance
 <br>  
@@ -1775,7 +1760,7 @@ This is the fourth instance.
 <br>  
 <br>  
 
-<a name="c15"></a>  
+<a id="c15"></a>  
 
 ### 文化中心(江子翠圖書館) Cultural Center (Jiangzicui Library)
   
@@ -2154,7 +2139,7 @@ This is the fifth time.
 <br>  
 
 
-<a name="c16"></a>  
+<a id="c16"></a>  
 
 ### 人渣走狗 Scumbags And Lackeys
 
@@ -2848,7 +2833,7 @@ line today、yahoo、youtube、X
 <br>  
 <br>  
 
-<a name="c17"></a>  
+<a id="c17"></a>  
 
 ## 繼續  Go on
 
@@ -3530,7 +3515,7 @@ we shamelessly deride.
 <br>  
 <br>  
 
-<a name="c18"></a>    
+<a id="c18"></a>    
 
 當是 A，當然可以有 B。  
 當是 A，想同時有 B、C、D 正經不容易。  
@@ -3543,12 +3528,14 @@ we shamelessly deride.
 
 昔有一小城，依巨山而天成。  
 巨山將圮，或傾或崩或瀉，  
-惟城臨沒之餘日可數而不可示。  
+惟城臨沒之餘日可數而不可示。    
 城中人獸雜處，有藉植以為群者，  
 先濟弱扶冤受擁戴而成主，  
 俟羽翼雙豐，  
 術妄詐虛偽植擁戴而成主。  
 <br>  
+( 2026/12/15: 昨晚被投放，說隔壁要垮了。==我一字不改==。)   
+<br>
 
 ### 堵
 廟堂之中，黨佞者私親為明臣，走獸者噬民為晦官。  
@@ -3575,11 +3562,11 @@ we shamelessly deride.
 <br>  
 
 用哲學解決物理問題，  
-無論有多精彩、多不得已、有什麼成果，  
 歧路亡羊。  
+無論有多精彩、多不得已、有什麼成果，  
 都解決不了物理問題。  
 
-這還是往好的方面來說。  
+這還是往好的方面來說。    
 政治權力是複雜的。  
 <br>  
 <br>  
@@ -3650,10 +3637,11 @@ we shamelessly deride.
 間隔天數：隨機。  
 實驗操作： 
 1. 同一時間段只點擊同一主題，或同一立場的貼文。  
-2. 時間到立即換主題、立場。   
-3. 觀察你被推薦什麼貼文。  
+2. 時間到立即換主題、立場。  
+3. 一直這樣反覆跳變。 
+4. 觀察你被推薦什麼貼文。  
 
-然後，想像你只用一隻手機，沒在跳變主題或立場。  
+接著，請想像你只有一隻手機，你沒在跳變主題或立場。  
 請再想像現在有政治事件，  
 或是正在選舉。  
 
@@ -3667,7 +3655,6 @@ we shamelessly deride.
 <br>  
 <br>  
 
-
 看完第三部，請再回去看第一部，  
 你會有不同的理解。  
 
@@ -3676,17 +3663,24 @@ we shamelessly deride.
 
 長見識。  
 
+<br>
+
 ---  
+
+<br>  
 
 是的，正是我們的沉默讓他們肆無忌憚。   
 
 馬的品格大家都知道，  
 這個政壇是怎麼對待他的?  
 
-不要相信那些什麼誰要幫你這種鬼話。  
+不要相信那些什麼「誰要幫你」這種鬼話。  
 那種東西的潛檯詞是：  
-你不想以私害公，那我們也不會有私。  
-只是碰巧我們本來就沒什麼公。  
+
+*你不想以私害公，那我們也不會有私。*  
+*只是碰巧我們本來就沒什麼公。*
+
+這是非常客氣的說法。  
 
 品格在這政壇是弱者與挨打的代名詞，  
 偏偏只有那些有品格的人，才能夠堅持。  
@@ -3704,12 +3698,18 @@ we shamelessly deride.
 否則，  
 把時間和精力花在陪伴家人朋友吧。  
 
-沈蔡陳怎麼造神，你會被怎麼變鬼。  
+我在精準的正面回答：**沉默會讓他們肆無忌憚。**   
+
+如果你沒有辦法作到「收的比說的多」，  
+萬一能帶動、有共嗚、可說服、被炒作，  
+沈蔡陳怎麼被造神，你就會被怎麼變鬼。    
+
 而且，這還算好的。  
-<br>  
 <br>  
 
 ---  
+
+<br>  
 
 真的，請你在看完第三部之後，  
 再回去看一次第一部。  
@@ -3718,17 +3718,15 @@ we shamelessly deride.
 可以和 AI 聊聊北歐福利國的人民素養。  
 這叫，  
 
-政治不正確。  
+**政治不正確。**  
 <br>  
 <br>  
 
 ## 柏拉圖  
 
 ### 問
-「民主是一門教育的事。  
-若在缺乏教育的群眾中推行民主，  
-就會變成寡頭政治。若繼續下去，  
-就會滋生煽動家。  
+「民主是一門教育的事。若在缺乏教育的群眾中推行民主，  
+就會變成寡頭政治。若繼續下去，就會滋生煽動家。  
 而煽動家又會催生獨裁者。」  
 
 — 柏拉圖  
@@ -3746,54 +3744,69 @@ we shamelessly deride.
 它精準捕捉了柏拉圖的憂慮，  
 卻也與他的原始論述有些許出入：  
 
-1. 文本出處與差異
-    • **非直接引述。**
-      在柏拉圖的著作（如《理想國》第八卷）中，
-      並沒有一字不差出現過「民主是一門教育的事」這句名言，
-      這通常是現代評論者將他的觀點總結而成的警句。
-      [1] (https://www.rti.org.tw/news/view/id/2092643), [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)
-    • **政體演變順序不同。**
-      柏拉圖在《理想國》中認為政體的退化順序是：
-      **貴族政體 → 榮譽政體**
-      **→ 寡頭政體 → 民主政體**
-      **→ 僭主（獨裁）政體。**
-      在他看來，是「寡頭政治」貧富差距過大引發革命才變成「民主」，
-      而非「民主」退化成「寡頭」；
-      但這句名言所說的「民主最終會滋生煽動家，
-      進而演變成獨裁者」，則完全符合柏拉圖的原意。
-      [1] (https://tw.news.yahoo.com/%E6%A5%8A%E7%A7%89%E5%84%92-%E5%A4%B1%E6%8E%A7%E7%9A%84%E6%B0%91%E4%B8%BB-%E6%98%AF%E6%BB%8B%E9%A4%8A%E7%8D%A8%E8%A3%81%E6%A5%B5%E6%AC%8A%E7%9A%84%E6%BA%AB%E5%BA%8A-210500317.html), [2] (https://en.wikipedia.org/wiki/Plato%27s_political_philosophy), [3] (https://zh.wikipedia.org/zh-tw/%E6%9F%8F%E6%8B%89%E5%9B%BE)
+1. 文本出處與差異  
+    • **非直接引述。**  
+      在柏拉圖的著作（如《理想國》第八卷）中，  
+      並沒有一字不差出現過「民主是一門教育的事」這句名言，  
+      這通常是現代評論者將他的觀點總結而成的警句。  
+      [1] (https://www.rti.org.tw/news/view/id/2092643),   
+      [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)  
 
-2. 柏拉圖的核心思想：
-   為什麼他對民主充滿戒心？
-   • **蘇格拉底之死的陰影。**
-     柏拉圖的老師蘇格拉底，
-     正是在雅典的民主制度下，
-     被一群容易受情緒煽動的公民陪審團投票判處死刑。
-     這讓柏拉圖對「多數決」產生了極深的不信任。
-     [1] (https://lib.ntcu.edu.tw/data/12/138), [2] (https://accrcw75.pixnet.net/blog/posts/5045523796), [3] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)
-   • **政治是一門專業。**
-     柏拉圖在《理想國》中提出著名的「航海寓言」：
-     開船需要懂天文與航海術的船長，
-     而不是讓船員投票決定誰來掌舵。
-     他認為治理國家同樣需要專業與智慧，
-     若交給缺乏理性訓練與公民素養的大眾，
-     投票就會變成一場比拼「誰更會討好群眾」的演講比賽（即民粹與煽動家的溫床）。
-     [1] (https://www.openculture.com/2016/11/why-socrates-hated-democracies-an-animated-case-for-why-self-government-requires-wisdom-education.html), [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/), [3] (https://translate.google.com/translate?u=https://www.facebook.com/groups/ClassicalEducation/posts/29391518383813766/&hl=zh&sl=en&tl=zh&client=sge)
-   • **無節制的自由導致混亂。**
-     柏拉圖警告，當民主社會過度追求絕對的自由與平等，
-     卻缺乏紀律與教育作為根基時，社會秩序會陷入混亂。
-     此時，人民為了尋求穩定，反而會擁戴一個強勢的「保護人」（煽動家），
-     最終讓這個人掌握大權，成為真正的獨裁者。
-     [1] (https://teachdemocracy.org/online-lesson/plato-and-aristotle-on-tyranny-and-the-rule-of-law/), [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/), [3] (https://translate.google.com/translate?u=https://www.facebook.com/groups/ClassicalEducation/posts/29391518383813766/&hl=zh&sl=en&tl=zh&client=sge)
+    • **政體演變順序不同。**  
+      柏拉圖在《理想國》中認為政體的退化順序是：  
+      **貴族政體 → 榮譽政體**  
+      **→ 寡頭政體 → 民主政體**  
+      **→ 僭主（獨裁）政體。**  
+      在他看來，是「寡頭政治」貧富差距過大引發革命才變成「民主」，    
+      而非「民主」退化成「寡頭」；   
+      但這句名言所說的「民主最終會滋生煽動家，  
+      進而演變成獨裁者」，則完全符合柏拉圖的原意。  
+      [1] (https://tw.news.yahoo.com/%E6%A5%8A%E7%A7%89%E5%84%92-%E5%A4%B1%E6%8E%A7%E7%9A%84%E6%B0%91%E4%B8%BB-%E6%98%AF%E6%BB%8B%E9%A4%8A%E7%8D%A8%E8%A3%81%E6%A5%B5%E6%AC%8A%E7%9A%84%E6%BA%AB%E5%BA%8A-210500317.html),   
+      [2] (https://en.wikipedia.org/wiki/Plato%27s_political_philosophy),   
+      [3] (https://zh.wikipedia.org/zh-tw/%E6%9F%8F%E6%8B%89%E5%9B%BE)  
 
-3. 對現代社會的啟示
-   • **從「反民主」到「深化民主」。**
-     柏拉圖當年因為不相信大眾能被充分教育，
-     所以主張由少數菁英（哲學家皇帝）來統治；
-     但現代政治學家（如約翰·杜威）則從另一個角度回應了柏拉圖的擔憂——既然民主已成普世價值，
-     那麼普及高品質的公民教育與媒體識讀，
-     就是防止民主退化為民粹與獨裁的唯一防線。
-     [1] (https://www.facebook.com/ArtLearning/posts/apologies-for-not-researching-this-quote-before-posting-while-john-dewey-wrote-e/1504754665011565/), [2] (https://www.reddit.com/r/QuotesPorn/comments/idd1bp/democracy_is_only_as_good_as_the_education_that/), [3] (https://accrcw75.pixnet.net/blog/posts/5045523796), [4] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)
+2. 柏拉圖的核心思想：  
+   為什麼他對民主充滿戒心？  
+   • **蘇格拉底之死的陰影。**  
+     柏拉圖的老師蘇格拉底，  
+     正是在雅典的民主制度下，  
+     被一群容易受情緒煽動的公民陪審團投票判處死刑。  
+     這讓柏拉圖對「多數決」產生了極深的不信任。  
+     [1] (https://lib.ntcu.edu.tw/data/12/138),   
+     [2] (https://accrcw75.pixnet.net/blog/posts/5045523796),   
+     [3] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)  
+
+   • **政治是一門專業。**  
+     柏拉圖在《理想國》中提出著名的「航海寓言」：  
+     開船需要懂天文與航海術的船長，  
+     而不是讓船員投票決定誰來掌舵。  
+     他認為治理國家同樣需要專業與智慧，  
+     若交給缺乏理性訓練與公民素養的大眾，  
+     投票就會變成一場比拼「誰更會討好群眾」的演講比賽（即民粹與煽動家的溫床）。  
+     [1] (https://www.openculture.com/2016/11/why-socrates-hated-democracies-an-animated-case-for-why-self-government-requires-wisdom-education.html),   
+     [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/),   
+     [3] (https://translate.google.com/translate?u=https://www.facebook.com/groups/ClassicalEducation/posts/29391518383813766/&hl=zh&sl=en&tl=zh&client=sge)  
+
+   • **無節制的自由導致混亂。**  
+     柏拉圖警告，當民主社會過度追求絕對的自由與平等，  
+     卻缺乏紀律與教育作為根基時，社會秩序會陷入混亂。  
+     此時，人民為了尋求穩定，反而會擁戴一個強勢的「保護人」（煽動家），  
+     最終讓這個人掌握大權，成為真正的獨裁者。  
+     [1] (https://teachdemocracy.org/online-lesson/plato-and-aristotle-on-tyranny-and-the-rule-of-law/),   
+     [2] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/),   
+     [3] (https://translate.google.com/translate?u=https://www.facebook.com/groups/ClassicalEducation/posts/29391518383813766/&hl=zh&sl=en&tl=zh&client=sge)  
+
+3. 對現代社會的啟示  
+   • **從「反民主」到「深化民主」。**  
+     柏拉圖當年因為不相信大眾能被充分教育，  
+     所以主張由少數菁英（哲學家皇帝）來統治；  
+     但現代政治學家（如約翰·杜威）則從另一個角度回應了柏拉圖的擔憂——既然民主已成普世價值，  
+     那麼普及高品質的公民教育與媒體識讀，  
+     就是防止民主退化為民粹與獨裁的唯一防線。  
+     [1] (https://www.facebook.com/ArtLearning/posts/apologies-for-not-researching-this-quote-before-posting-while-john-dewey-wrote-e/1504754665011565/),   
+     [2] (https://www.reddit.com/r/QuotesPorn/comments/idd1bp/democracy_is_only_as_good_as_the_education_that/),   
+     [3] (https://accrcw75.pixnet.net/blog/posts/5045523796),   
+     [4] (https://www.facebook.com/groups/357987254268070/posts/5022557381144344/)
 
 <br>  
 
@@ -3802,4 +3815,5 @@ we shamelessly deride.
 <br>  
 [< Back to Index >](#idx)  
 
-> 建立：2026/12/15
+> 建立：2026/12/14  
+> 修改：2026/12/15
