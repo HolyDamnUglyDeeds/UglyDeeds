@@ -7,10 +7,10 @@ This is for the github codespaces.
 ## Files:
 - **.vscode** (folder of configure files)
     - settings.json  
-    - style.css (the final css file of markdown)
     - my-snippets.code-snippets
+
+- **main.md** (main article file)
+- *style.css** (the final css file of markdown)
 - **traslation.prompt** the prompt I use to translate articles into English.
-- **full.md** the main markdown file, full version
-- **short.md** the main markdown file, short version
 - **README.md**  (this file)  
   
